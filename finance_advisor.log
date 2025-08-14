@@ -1,0 +1,1649 @@
+2025-08-13 15:33:43,020 - __main__ - INFO - Database initialized successfully
+2025-08-13 15:33:43,020 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 15:33:48,128 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 15:33:48,159 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 15:34:03,606 - huggingface_hub.file_download - WARNING - Error while downloading from https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/641593c3b25bec0b1efe9f0f7d7a67f7243f86a3/model-00002-of-00002.safetensors: HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Read timed out.
+Trying to resume download...
+2025-08-13 15:34:03,607 - huggingface_hub.file_download - WARNING - Error while downloading from https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/641593c3b25bec0b1efe9f0f7d7a67f7243f86a3/model-00001-of-00002.safetensors: HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Read timed out.
+Trying to resume download...
+2025-08-13 15:47:57,734 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 15:47:57,928 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 15:47:57,930 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 15:47:58,534 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.10.148:5000
+2025-08-13 15:47:58,535 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 15:47:58,601 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 15:48:22,597 - __main__ - INFO - Database initialized successfully
+2025-08-13 15:48:22,597 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 15:48:37,825 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 15:48:37,869 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 15:48:37,870 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 15:48:37,953 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 15:48:38,038 - werkzeug - INFO -  * Debugger PIN: 893-789-958
+2025-08-13 15:48:39,475 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:48:39] "GET / HTTP/1.1" 200 -
+2025-08-13 15:48:39,683 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:48:39] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-08-13 15:48:39,685 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:48:39] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-08-13 15:48:40,553 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:48:40] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-08-13 15:49:18,021 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:49:18] "GET /register?plan=professional HTTP/1.1" 200 -
+2025-08-13 15:49:18,049 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:49:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 15:49:18,053 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:49:18] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 15:49:18,213 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:49:18] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-08-13 15:49:30,193 - werkzeug - INFO - 172.17.10.148 - - [13/Aug/2025 15:49:30] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-08-13 15:59:49,014 - __main__ - INFO - Database initialized successfully
+2025-08-13 15:59:49,014 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 15:59:49,225 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 15:59:49,225 - huggingface_hub.utils._http - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-13 15:59:50,258 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 15:59:50,259 - huggingface_hub.utils._http - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-13 15:59:52,290 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 15:59:52,291 - huggingface_hub.utils._http - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-13 15:59:56,330 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 15:59:56,330 - huggingface_hub.utils._http - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-13 16:00:04,372 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:00:04,372 - huggingface_hub.utils._http - WARNING - Retrying in 8s [Retry 5/5].
+2025-08-13 16:00:12,406 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:00:12,952 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/config.json
+2025-08-13 16:00:12,952 - huggingface_hub.utils._http - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-13 16:00:33,967 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:00:34,037 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:00:34,037 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:00:34,232 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.112.166:5000
+2025-08-13 16:00:34,234 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 16:00:34,256 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 16:00:48,739 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:00:48,739 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:00:48,915 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:00:48,915 - huggingface_hub.utils._http - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-13 16:00:49,948 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:00:49,949 - huggingface_hub.utils._http - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-13 16:00:51,998 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:00:51,998 - huggingface_hub.utils._http - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-13 16:00:56,025 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:00:56,025 - huggingface_hub.utils._http - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-13 16:01:04,047 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:01:04,048 - huggingface_hub.utils._http - WARNING - Retrying in 8s [Retry 5/5].
+2025-08-13 16:01:12,091 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/tokenizer_config.json
+2025-08-13 16:01:12,380 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/config.json
+2025-08-13 16:01:12,380 - huggingface_hub.utils._http - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-13 16:01:13,406 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/config.json
+2025-08-13 16:01:13,407 - huggingface_hub.utils._http - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-13 16:01:15,445 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/config.json
+2025-08-13 16:01:15,445 - huggingface_hub.utils._http - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-13 16:01:19,471 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/config.json
+2025-08-13 16:01:19,472 - huggingface_hub.utils._http - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-13 16:01:27,499 - huggingface_hub.utils._http - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/main/config.json
+2025-08-13 16:01:27,500 - huggingface_hub.utils._http - WARNING - Retrying in 8s [Retry 5/5].
+2025-08-13 16:01:48,859 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:01:48,883 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:01:48,883 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:01:48,934 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 16:01:48,992 - werkzeug - INFO -  * Debugger PIN: 893-789-958
+2025-08-13 16:01:50,735 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:01:50] "GET / HTTP/1.1" 200 -
+2025-08-13 16:01:51,825 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:01:51] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-08-13 16:01:52,099 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:01:52] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-08-13 16:02:11,765 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:11] "GET /register?plan=professional HTTP/1.1" 200 -
+2025-08-13 16:02:11,795 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:02:11,796 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:11] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:02:33,671 - __main__ - ERROR - Registration error: create_user() takes from 3 to 4 positional arguments but 6 were given
+2025-08-13 16:02:33,673 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:33] "POST /register?plan=professional HTTP/1.1" 200 -
+2025-08-13 16:02:33,695 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:02:33,696 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:02:51,653 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:51] "GET /login HTTP/1.1" 200 -
+2025-08-13 16:02:51,667 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:02:51,667 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:02:57,698 - __main__ - WARNING - Failed login attempt for username: mithilan
+2025-08-13 16:02:57,700 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:57] "POST /login HTTP/1.1" 200 -
+2025-08-13 16:02:57,715 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:57] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:02:57,715 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:02:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:03:00,623 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:03:00] "GET /register HTTP/1.1" 200 -
+2025-08-13 16:03:00,647 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:03:00] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:03:00,648 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:03:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:03:23,584 - __main__ - ERROR - Registration error: create_user() takes from 3 to 4 positional arguments but 6 were given
+2025-08-13 16:03:23,586 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:03:23] "POST /register HTTP/1.1" 200 -
+2025-08-13 16:03:23,607 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:03:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:03:23,607 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:03:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:04:42,490 - werkzeug - INFO -  * Detected change in 'C:\\Users\\mithilan\\finance_advisor\\app.py', reloading
+2025-08-13 16:04:45,460 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 16:05:07,965 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:05:07,966 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:05:26,566 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:05:26,582 - __main__ - INFO - Error templates created successfully
+2025-08-13 16:05:26,610 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:05:26,610 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:05:26,700 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 16:05:26,731 - werkzeug - INFO -  * Debugger PIN: 893-789-958
+2025-08-13 16:07:10,201 - __main__ - ERROR - Registration error: create_user() takes from 3 to 4 positional arguments but 6 were given
+2025-08-13 16:07:10,241 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:07:10] "POST /register HTTP/1.1" 200 -
+2025-08-13 16:07:10,412 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:07:10] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:07:10,413 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:07:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:07:13,992 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:07:13] "GET /register HTTP/1.1" 200 -
+2025-08-13 16:08:11,427 - app - INFO - Database initialized successfully
+2025-08-13 16:08:11,428 - app - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:08:21,975 - app - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:08:21,979 - app - INFO - Error templates created successfully
+2025-08-13 16:09:50,825 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:09:50,825 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:09:59,945 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:09:59,972 - __main__ - INFO - Error templates created successfully
+2025-08-13 16:10:00,012 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:10:00,012 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:10:00,108 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.112.166:5000
+2025-08-13 16:10:00,110 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 16:10:00,153 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 16:10:09,922 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:10:09,923 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:10:32,509 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:10:32,517 - __main__ - INFO - Error templates created successfully
+2025-08-13 16:10:32,533 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:10:32,533 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:10:32,580 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 16:10:32,610 - werkzeug - INFO -  * Debugger PIN: 893-789-958
+2025-08-13 16:18:27,886 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:18:27] "GET / HTTP/1.1" 200 -
+2025-08-13 16:18:28,098 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:18:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:18:28,098 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:18:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:19:08,894 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:19:08] "GET /register HTTP/1.1" 200 -
+2025-08-13 16:19:08,916 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:19:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:19:08,930 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:19:08] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:21:58,444 - __main__ - ERROR - Registration error: create_user() takes from 3 to 4 positional arguments but 6 were given
+2025-08-13 16:21:58,449 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:21:58] "POST /register HTTP/1.1" 200 -
+2025-08-13 16:21:58,469 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:21:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:21:58,475 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:21:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:27:12,115 - werkzeug - INFO -  * Detected change in 'C:\\Users\\mithilan\\finance_advisor\\models.py', reloading
+2025-08-13 16:27:15,592 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 16:27:25,676 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:27:25,676 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:27:42,842 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:27:42,846 - __main__ - INFO - Error templates created successfully
+2025-08-13 16:27:42,866 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:27:42,866 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:27:42,962 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 16:27:43,007 - werkzeug - INFO -  * Debugger PIN: 893-789-958
+2025-08-13 16:31:18,531 - app - INFO - Database initialized successfully
+2025-08-13 16:31:18,532 - app - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:31:32,831 - app - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:31:32,840 - app - INFO - Error templates created successfully
+2025-08-13 16:32:39,501 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:32:39,502 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:32:49,760 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:32:49,768 - __main__ - INFO - Error templates created successfully
+2025-08-13 16:32:49,804 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:32:49,804 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:32:49,969 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.10.148:5000
+2025-08-13 16:32:49,970 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 16:32:49,986 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 16:32:59,148 - __main__ - INFO - Database initialized successfully
+2025-08-13 16:32:59,148 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 16:33:23,079 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 16:33:23,089 - __main__ - INFO - Error templates created successfully
+2025-08-13 16:33:23,141 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 16:33:23,141 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 16:33:23,258 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 16:33:23,301 - werkzeug - INFO -  * Debugger PIN: 893-789-958
+2025-08-13 16:33:25,036 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:33:25] "GET / HTTP/1.1" 200 -
+2025-08-13 16:33:25,447 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:33:25] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:33:25,447 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:33:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:33:33,568 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:33:33] "GET /register?plan=professional HTTP/1.1" 200 -
+2025-08-13 16:33:33,593 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:33:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:33:33,595 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:33:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:34:03,661 - __main__ - INFO - New user registered: mithilan (professional)
+2025-08-13 16:34:03,668 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:03] "[32mPOST /register?plan=professional HTTP/1.1[0m" 302 -
+2025-08-13 16:34:03,706 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:03] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 16:34:03,727 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:34:03,727 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:34:04,961 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:04] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 16:34:05,007 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:05] "[35m[1mGET /api/market/indices HTTP/1.1[0m" 500 -
+2025-08-13 16:34:54,548 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:54] "GET /budget HTTP/1.1" 200 -
+2025-08-13 16:34:54,561 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:34:54,562 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:34:57,798 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:57] "GET /summarizer HTTP/1.1" 200 -
+2025-08-13 16:34:57,809 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:34:57,809 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:34:57] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:35:03,349 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:03] "GET /learning HTTP/1.1" 200 -
+2025-08-13 16:35:03,361 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:35:03,362 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:35:08,493 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:08] "GET /emergency HTTP/1.1" 200 -
+2025-08-13 16:35:08,505 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:35:08,506 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:08] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:35:16,684 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:16] "GET /api/chat/history?limit=5 HTTP/1.1" 200 -
+2025-08-13 16:35:26,583 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:35:26] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 16:36:42,800 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:36:42] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 16:39:55,091 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:39:55] "GET /emergency HTTP/1.1" 200 -
+2025-08-13 16:39:55,105 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:39:55] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:39:55,105 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:39:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:39:59,440 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:39:59] "GET /learning HTTP/1.1" 200 -
+2025-08-13 16:39:59,453 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:39:59] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:39:59,453 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:39:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:40:34,433 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:34] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 16:40:34,445 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:40:34,446 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:40:35,426 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:35] "[35m[1mGET /api/market/indices HTTP/1.1[0m" 500 -
+2025-08-13 16:40:36,937 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:36] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 16:40:50,417 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:50] "GET /budget HTTP/1.1" 200 -
+2025-08-13 16:40:50,428 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:40:50,430 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:40:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:41:19,218 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:41:19] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 16:41:34,385 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:41:34] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 16:41:40,791 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:41:40] "POST /api/budget/save HTTP/1.1" 200 -
+2025-08-13 16:42:06,496 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:06] "GET /api/chat/history?limit=5 HTTP/1.1" 200 -
+2025-08-13 16:42:15,505 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:15] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 16:42:28,120 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:28] "GET /emergency HTTP/1.1" 200 -
+2025-08-13 16:42:28,135 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:42:28,135 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:42:33,994 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:33] "GET /tax HTTP/1.1" 200 -
+2025-08-13 16:42:34,003 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 16:42:34,005 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:42:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 16:43:09,462 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:43:09] "POST /api/tax/calculate HTTP/1.1" 200 -
+2025-08-13 16:43:10,074 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 16:43:10] "POST /api/tax/calculate HTTP/1.1" 200 -
+2025-08-13 17:02:19,656 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:02:19,656 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 17:02:24,458 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 17:02:24,474 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 17:14:48,702 - huggingface_hub.file_download - WARNING - Error while downloading from https://huggingface.co/ibm-granite/granite-3.2-2b-instruct/resolve/641593c3b25bec0b1efe9f0f7d7a67f7243f86a3/model-00001-of-00002.safetensors: HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Read timed out.
+Trying to resume download...
+2025-08-13 17:15:12,532 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:15:12,532 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 17:24:50,774 - huggingface_hub.file_download - WARNING - Error while downloading from https://cas-bridge.xethub.hf.co/xet-bridge-us/67b3bdb37991efe21b3e1551/e57a1c3eda9c3f8c48445e8c49bd62a78393d6593a56c074d68af224b8f3e34f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cas%2F20250813%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250813T114521Z&X-Amz-Expires=3600&X-Amz-Signature=67336b08207c67dfedff8cdee8fdb6c2c83714792a6d178210947f0411ff6693&X-Amz-SignedHeaders=host&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model-00001-of-00002.safetensors%3B+filename%3D%22model-00001-of-00002.safetensors%22%3B&x-id=GetObject&Expires=1755089121&Policy=eyJTdGF0ZW1lbnQiOlt7IkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc1NTA4OTEyMX19LCJSZXNvdXJjZSI6Imh0dHBzOi8vY2FzLWJyaWRnZS54ZXRodWIuaGYuY28veGV0LWJyaWRnZS11cy82N2IzYmRiMzc5OTFlZmUyMWIzZTE1NTEvZTU3YTFjM2VkYTljM2Y4YzQ4NDQ1ZThjNDliZDYyYTc4MzkzZDY1OTNhNTZjMDc0ZDY4YWYyMjRiOGYzZTM0ZioifV19&Signature=XZdf0FU%7EgLJhcNi-Tb0kPzn13P7DJdKvexO8%7EVeNSm2iIKXHemCDjbpwqqKW7YOClEPznK7v3-LgHbGK7AFjtWtuBT6su3zKm6t8OOaf2fS4wu%7Es4piuhZ-C5LfE9dt1LwnvNtTwAlvNS3HSjrksG6kEIc6jxzl3C1cIPIIEnkuji-yWffJAyzUJchzL1Kvu5fKMmrJMfuNX8vY8oGexnGEHCpMiZjxHpe%7E4%7ErOSRVRt33YkXZOn0rnWKsOG36fClrupTvMlHwYE2k6mPiOXgJZEHTRn5oDPrCeEbfbukb3asY1HR0sfcsyDMsb-Ch3B6TFWna40og3O2kshU1Qm5g__&Key-Pair-Id=K2L8F4GPSG1IFC: HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Read timed out.
+Trying to resume download...
+2025-08-13 17:25:02,827 - __main__ - ERROR - Error loading Granite model: (MaxRetryError('HTTPSConnectionPool(host=\'cas-bridge.xethub.hf.co\', port=443): Max retries exceeded with url: /xet-bridge-us/67b3bdb37991efe21b3e1551/e57a1c3eda9c3f8c48445e8c49bd62a78393d6593a56c074d68af224b8f3e34f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cas%2F20250813%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250813T114521Z&X-Amz-Expires=3600&X-Amz-Signature=67336b08207c67dfedff8cdee8fdb6c2c83714792a6d178210947f0411ff6693&X-Amz-SignedHeaders=host&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model-00001-of-00002.safetensors%3B+filename%3D%22model-00001-of-00002.safetensors%22%3B&x-id=GetObject&Expires=1755089121&Policy=eyJTdGF0ZW1lbnQiOlt7IkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc1NTA4OTEyMX19LCJSZXNvdXJjZSI6Imh0dHBzOi8vY2FzLWJyaWRnZS54ZXRodWIuaGYuY28veGV0LWJyaWRnZS11cy82N2IzYmRiMzc5OTFlZmUyMWIzZTE1NTEvZTU3YTFjM2VkYTljM2Y4YzQ4NDQ1ZThjNDliZDYyYTc4MzkzZDY1OTNhNTZjMDc0ZDY4YWYyMjRiOGYzZTM0ZioifV19&Signature=XZdf0FU~gLJhcNi-Tb0kPzn13P7DJdKvexO8~VeNSm2iIKXHemCDjbpwqqKW7YOClEPznK7v3-LgHbGK7AFjtWtuBT6su3zKm6t8OOaf2fS4wu~s4piuhZ-C5LfE9dt1LwnvNtTwAlvNS3HSjrksG6kEIc6jxzl3C1cIPIIEnkuji-yWffJAyzUJchzL1Kvu5fKMmrJMfuNX8vY8oGexnGEHCpMiZjxHpe~4~rOSRVRt33YkXZOn0rnWKsOG36fClrupTvMlHwYE2k6mPiOXgJZEHTRn5oDPrCeEbfbukb3asY1HR0sfcsyDMsb-Ch3B6TFWna40og3O2kshU1Qm5g__&Key-Pair-Id=K2L8F4GPSG1IFC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001755200A510>: Failed to resolve \'cas-bridge.xethub.hf.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: b9ecec4a-68ce-44c3-bb7c-7f1fa6cb516d)')
+2025-08-13 17:25:02,827 - __main__ - INFO - Continuing without AI model - app will work with limited functionality
+2025-08-13 17:25:02,827 - __main__ - INFO - Error templates created successfully
+2025-08-13 17:25:02,827 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 17:25:02,827 - __main__ - INFO - AI Model Status: Not Loaded
+2025-08-13 17:25:02,844 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.3.201:5000
+2025-08-13 17:25:02,844 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 17:25:02,858 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-13 17:25:08,249 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:25:08,249 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 17:25:24,638 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 17:25:30,543 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 17:25:30,545 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 17:25:30,547 - __main__ - INFO - Error templates created successfully
+2025-08-13 17:25:30,555 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 17:25:30,555 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 17:25:30,571 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 17:25:30,571 - werkzeug - INFO -  * Debugger PIN: 685-840-657
+2025-08-13 17:39:38,910 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:39:38] "GET / HTTP/1.1" 200 -
+2025-08-13 17:39:38,969 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:39:38] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-08-13 17:39:38,984 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:39:38] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-08-13 17:39:46,547 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:39:46] "GET /favicon.ico HTTP/1.1" 200 -
+2025-08-13 17:44:08,774 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:44:08,774 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 17:49:35,054 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:49:35,054 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 17:49:59,246 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 17:49:59,246 - __main__ - INFO - Error templates created successfully
+2025-08-13 17:49:59,246 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 17:49:59,246 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 17:49:59,271 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.48.129.113:5000
+2025-08-13 17:49:59,271 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 17:49:59,273 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 17:50:03,382 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:50:03,382 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 17:51:01,979 - __main__ - ERROR - Error loading Granite model: (ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')), '(Request ID: fd667cbd-8e54-4830-a309-554bdabf4b2d)')
+2025-08-13 17:51:01,980 - __main__ - INFO - Continuing without AI model - app will work with limited functionality
+2025-08-13 17:51:01,981 - __main__ - INFO - Error templates created successfully
+2025-08-13 17:51:02,000 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 17:51:02,002 - __main__ - INFO - AI Model Status: Not Loaded
+2025-08-13 17:51:02,032 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 17:51:02,039 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 17:51:02,139 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:02] "GET / HTTP/1.1" 200 -
+2025-08-13 17:51:02,157 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:02] "GET / HTTP/1.1" 200 -
+2025-08-13 17:51:04,090 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:51:04,090 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:04] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:51:04,970 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:04] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:51:09,593 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:09] "GET / HTTP/1.1" 200 -
+2025-08-13 17:51:09,602 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:09] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:51:09,602 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:51:09,624 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:09] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:51:23,139 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:23] "GET /register?plan=student HTTP/1.1" 200 -
+2025-08-13 17:51:23,157 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:51:23,157 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:51:23,184 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:23] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:51:26,208 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:26] "GET /login HTTP/1.1" 200 -
+2025-08-13 17:51:26,225 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:26] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:51:26,225 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:51:26,250 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:26] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:51:32,210 - __main__ - WARNING - Failed login attempt for username: KIRIT P S
+2025-08-13 17:51:32,211 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:32] "POST /login HTTP/1.1" 200 -
+2025-08-13 17:51:32,221 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:51:32,221 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:51:32,250 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:32] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:51:34,631 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:34] "GET /register HTTP/1.1" 200 -
+2025-08-13 17:51:34,649 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:51:34,649 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:51:34,676 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:51:34] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:52:05,885 - __main__ - INFO - New user registered: kirit (student)
+2025-08-13 17:52:05,885 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:05] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-08-13 17:52:05,942 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:05] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 17:52:05,954 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:52:05,954 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:52:06,002 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:06] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:52:07,799 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:07] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 17:52:11,878 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:11] "GET /budget HTTP/1.1" 200 -
+2025-08-13 17:52:11,886 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:11] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 17:52:11,888 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 17:52:11,922 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:11] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 17:52:25,815 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:25] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 17:52:28,117 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:28] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 17:52:29,451 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:29] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 17:52:30,735 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:30] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 17:52:33,724 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:33] "GET /api/chat/history?limit=5 HTTP/1.1" 200 -
+2025-08-13 17:52:37,650 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:52:37] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 17:58:53,638 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 17:58:54,186 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 17:58:58,295 - __main__ - INFO - Database initialized successfully
+2025-08-13 17:58:58,296 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct on cpu
+2025-08-13 17:59:05,557 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 17:59:05,597 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 17:59:14,803 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:59:14] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 17:59:44,478 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:59:44] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 17:59:52,219 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:59:52] "GET /api/chat/history?limit=5 HTTP/1.1" 200 -
+2025-08-13 17:59:55,499 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 17:59:55] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 18:13:18,259 - __main__ - INFO - Database initialized successfully
+2025-08-13 18:13:18,261 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 18:13:20,375 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 18:13:23,858 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 18:13:23,861 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 18:13:23,863 - __main__ - INFO - Error templates created successfully
+2025-08-13 18:13:23,869 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 18:13:23,869 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 18:13:23,886 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.3.201:5000
+2025-08-13 18:13:23,888 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 18:13:23,890 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 18:13:28,606 - __main__ - INFO - Database initialized successfully
+2025-08-13 18:13:28,606 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 18:13:30,025 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 18:13:33,621 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 18:13:33,631 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 18:13:33,631 - __main__ - INFO - Error templates created successfully
+2025-08-13 18:13:33,631 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 18:13:33,631 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 18:13:33,641 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 18:13:33,641 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 18:13:50,790 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:50] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-13 18:13:50,880 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:50] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 18:13:50,971 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 18:13:50,971 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 18:13:51,193 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:51] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 18:13:52,786 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:52] "[35m[1mPOST /api/chat/query HTTP/1.1[0m" 500 -
+2025-08-13 18:13:59,974 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:59] "GET /budget HTTP/1.1" 200 -
+2025-08-13 18:13:59,987 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 18:13:59,987 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:13:59] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 18:14:00,025 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:14:00] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 18:14:12,453 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:14:12] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 18:31:15,590 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 18:31:15] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 18:32:16,794 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\api\\chat.py', reloading
+2025-08-13 18:32:17,580 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 18:32:21,928 - __main__ - INFO - Database initialized successfully
+2025-08-13 18:32:21,928 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 18:32:23,511 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 18:32:26,442 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 18:32:26,442 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 18:32:26,448 - __main__ - INFO - Error templates created successfully
+2025-08-13 18:32:26,452 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 18:32:26,452 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 18:32:26,454 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 18:32:26,454 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:05:27,964 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\api\\budget.py', reloading
+2025-08-13 19:05:28,755 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:05:33,753 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:05:33,754 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 19:05:35,470 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:05:38,624 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 19:05:38,624 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 19:05:38,634 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:05:38,634 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:05:38,634 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:05:38,645 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:05:38,645 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:05:45,989 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\api\\budget.py', reloading
+2025-08-13 19:05:46,773 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:23:19,939 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:23:19,939 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 19:23:22,249 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:23:24,994 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 19:23:24,994 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 19:23:24,994 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:23:24,994 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:23:24,994 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:23:25,002 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.137.39:5000
+2025-08-13 19:23:25,002 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 19:23:25,002 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:23:29,187 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:23:29,187 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 19:23:30,775 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:23:35,152 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 19:23:35,156 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 19:23:35,156 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:23:35,161 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:23:35,161 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:23:35,166 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:23:35,169 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:23:35,211 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:35] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-13 19:23:35,240 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:35] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 19:23:35,314 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:23:35,314 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:35] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:23:35,402 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:35] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:23:36,865 - app - INFO - Database initialized successfully
+2025-08-13 19:23:36,865 - app - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 19:23:38,244 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322981888 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-13 19:23:39,235 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:39] "GET /budget HTTP/1.1" 200 -
+2025-08-13 19:23:39,265 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:23:39,267 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:23:39,355 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:39] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:23:41,396 - app - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 19:23:41,396 - app - INFO - Error templates created successfully
+2025-08-13 19:23:42,068 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:23:42,077 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:23:42] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-13 19:24:02,177 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:24:02,177 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:24:02] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:27:42,016 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:27:42,016 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:27:42] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:28:25,770 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:28:25] "GET /api/chat/history?limit=5 HTTP/1.1" 200 -
+2025-08-13 19:28:28,740 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:28:28,740 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:28:28] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-13 19:30:56,080 - __main__ - INFO - User logged out: kirit
+2025-08-13 19:30:56,083 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:30:56] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-13 19:30:56,103 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:30:56] "GET / HTTP/1.1" 200 -
+2025-08-13 19:30:56,113 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:30:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:30:56,113 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:30:56] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:30:56,168 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:30:56] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:31:01,756 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:31:01] "GET /register?plan=professional HTTP/1.1" 200 -
+2025-08-13 19:31:01,759 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:31:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:31:01,759 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:31:01] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:31:01,798 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:31:01] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:06,829 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:06] "[31m[1mPOST /api/budget/optimize HTTP/1.1[0m" 401 -
+2025-08-13 19:33:13,482 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:13] "[31m[1mPOST /api/budget/optimize HTTP/1.1[0m" 401 -
+2025-08-13 19:33:15,434 - __main__ - INFO - User logged out: User
+2025-08-13 19:33:15,434 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:15] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-13 19:33:15,458 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:15] "GET / HTTP/1.1" 200 -
+2025-08-13 19:33:15,469 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:15,469 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:15,528 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:15] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:17,113 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:17] "GET /register HTTP/1.1" 200 -
+2025-08-13 19:33:17,121 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:17,121 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:17,153 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:17] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:20,186 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:20] "GET /login HTTP/1.1" 200 -
+2025-08-13 19:33:20,187 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:20,187 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:20] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:20,223 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:20] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:32,281 - __main__ - WARNING - Failed login attempt for username: kirit
+2025-08-13 19:33:32,282 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:32] "POST /login HTTP/1.1" 200 -
+2025-08-13 19:33:32,293 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:32,293 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:32,326 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:32] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:41,045 - __main__ - WARNING - Failed login attempt for username: pskirit
+2025-08-13 19:33:41,045 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:41] "POST /login HTTP/1.1" 200 -
+2025-08-13 19:33:41,058 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:41,058 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:41,090 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:41] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:47,166 - __main__ - WARNING - Failed login attempt for username: kirit
+2025-08-13 19:33:47,166 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:47] "POST /login HTTP/1.1" 200 -
+2025-08-13 19:33:47,183 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:47,183 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:47,215 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:47] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:33:48,775 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:48] "GET /register HTTP/1.1" 200 -
+2025-08-13 19:33:48,797 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:33:48,797 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:48] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:33:48,822 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:33:48] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:34:18,878 - __main__ - INFO - New user registered: kirit (student)
+2025-08-13 19:34:18,878 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:18] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-08-13 19:34:18,894 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:18] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 19:34:18,896 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:34:18,896 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:18] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:34:18,940 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:18] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:34:19,862 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:34:19,879 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:19] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-13 19:34:28,594 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:28] "GET /budget HTTP/1.1" 200 -
+2025-08-13 19:34:28,607 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:34:28,607 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:34:28,644 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:28] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-13 19:34:42,580 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:34:42,580 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:34:42] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:39:08,265 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:39:09,899 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:39:14,179 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:39:14,179 - __main__ - INFO - Loading LLaMA model: meta-llama/Llama-2-7b-chat-hf
+2025-08-13 19:39:15,005 - __main__ - ERROR - Error loading LLaMA model: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-2-7b-chat-hf.
+401 Client Error. (Request ID: Root=1-689c9c8a-7bfa487e6c3dc9573503050a;db52e0fa-b49d-4a4d-b4b1-6c187464b6d6)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-2-7b-chat-hf/resolve/main/config.json.
+Access to model meta-llama/Llama-2-7b-chat-hf is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-08-13 19:39:15,005 - __main__ - INFO - Starting Finance Advisor app on port 5000
+2025-08-13 19:39:15,005 - __main__ - INFO - AI Model Status: Not Loaded
+2025-08-13 19:39:15,018 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:39:15,018 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:39:44,349 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:39:44] "[33mGET /budget HTTP/1.1[0m" 404 -
+2025-08-13 19:39:44,411 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:39:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-13 19:47:52,000 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:47:52,709 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:47:56,751 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:47:56,751 - __main__ - INFO - Loading LLaMA model: EleutherAI/gpt-j-6B
+2025-08-13 19:48:05,040 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 19:49:10,516 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:49:10,516 - __main__ - INFO - Loading LLaMA model: EleutherAI/gpt-neo-1.3B
+2025-08-13 19:49:15,001 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 19:50:01,726 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:50:01,726 - __main__ - INFO - Loading LLaMA model: distilgpt2
+2025-08-13 19:50:09,407 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 19:51:04,060 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:51:05,173 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:51:05,173 - __main__ - INFO - Starting Finance Advisor app on port 5000
+2025-08-13 19:51:05,173 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:51:05,178 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.137.39:5000
+2025-08-13 19:51:05,178 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-13 19:51:05,178 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:51:09,264 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:51:09,264 - __main__ - INFO - Loading LLaMA model: distilgpt2
+2025-08-13 19:51:11,035 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:51:11,805 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:51:11,805 - __main__ - INFO - Starting Finance Advisor app on port 5000
+2025-08-13 19:51:11,805 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:51:11,808 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:51:11,808 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:51:16,409 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:16] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-08-13 19:51:16,488 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:16] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-13 19:51:16,499 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:16] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-13 19:51:16,646 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-13 19:51:16,655 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:16] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,181 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-08-13 19:51:19,195 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,195 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,204 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,211 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,923 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-08-13 19:51:19,940 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,940 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,945 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:19,960 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:19] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:20,143 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:20] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-08-13 19:51:20,155 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:20] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:51:20,156 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:20] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-13 19:51:20,160 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:20] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:20,174 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:20] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:51:24,208 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:24] "[33mGET /budget HTTP/1.1[0m" 404 -
+2025-08-13 19:51:26,025 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:51:26] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-08-13 19:53:15,360 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:53:16,160 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:53:20,202 - main - INFO - Database initialized successfully
+2025-08-13 19:53:20,202 - main - INFO - Loading AI model: distilgpt2
+2025-08-13 19:53:22,702 - main - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:53:22,702 - main - INFO - Starting app on port 5000
+2025-08-13 19:53:22,702 - main - INFO - AI Model Status: Loaded
+2025-08-13 19:53:22,717 - main - WARNING -  * Debugger is active!
+2025-08-13 19:53:22,721 - main - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:54:00,971 - main - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:00] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-08-13 19:54:02,295 - main - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:02] "[33mGET /register HTTP/1.1[0m" 404 -
+2025-08-13 19:54:07,765 - main - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:07] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-08-13 19:54:07,824 - main - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:07] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:54:07,825 - main - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:07] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-13 19:54:07,834 - main - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:07] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-13 19:54:12,654 - main - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:54:13,376 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:54:17,714 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:54:17,714 - __main__ - INFO - Loading LLaMA model: distilgpt2
+2025-08-13 19:54:19,559 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:54:20,370 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:54:20,371 - __main__ - INFO - Starting Finance Advisor app on port 5000
+2025-08-13 19:54:20,371 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:54:20,375 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:54:20,380 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:54:22,540 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:54:23,240 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:54:28,096 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:54:28,096 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 19:54:29,808 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:54:33,111 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 19:54:33,113 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 19:54:33,114 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:54:33,119 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:54:33,119 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:54:33,126 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:54:33,129 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:54:46,249 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:46] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-13 19:54:46,275 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:46] "GET /dashboard HTTP/1.1" 200 -
+2025-08-13 19:54:46,339 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:54:46,342 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:46] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:54:47,893 - app - INFO - Database initialized successfully
+2025-08-13 19:54:47,893 - app - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 19:54:49,533 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:54:49,550 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322981888 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-13 19:54:52,432 - app - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 19:54:52,432 - app - INFO - Error templates created successfully
+2025-08-13 19:54:52,591 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:54:52,607 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:54:52] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-13 19:55:09,706 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:09] "GET /budget HTTP/1.1" 200 -
+2025-08-13 19:55:09,719 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:55:09,719 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:09] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:55:21,398 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:21,398 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:21] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:24,202 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:24,202 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:24] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:24,352 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:24,352 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:24] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:24,584 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:24,585 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:24] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:25,187 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:25,187 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:25] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:25,515 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:25,515 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:25] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:25,669 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:25,669 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:25] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:25,836 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:25,836 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:25] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:55:26,063 - app - ERROR - Error generating AI response: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument index in method wrapper_CUDA__index_select)
+2025-08-13 19:55:26,063 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:55:26] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:56:34,300 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:56:35,563 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:56:39,983 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:56:39,983 - __main__ - INFO - Loading IBM Granite model: distilgpt2
+2025-08-13 19:56:42,058 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:56:42,898 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:56:42,898 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:56:42,908 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:56:42,908 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:56:42,908 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:56:42,915 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:56:46,178 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:56:46,807 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:56:51,546 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:56:51,546 - __main__ - INFO - Loading IBM Granite model: distilgpt2
+2025-08-13 19:56:54,114 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:56:54,982 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:56:54,983 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:56:54,987 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:56:54,988 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:56:54,993 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:56:54,996 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:57:11,865 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 19:57:12,680 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 19:57:17,211 - __main__ - INFO - Database initialized successfully
+2025-08-13 19:57:17,211 - __main__ - INFO - Loading IBM Granite model: distilgpt2
+2025-08-13 19:57:19,670 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:57:20,571 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:57:20,571 - __main__ - INFO - Error templates created successfully
+2025-08-13 19:57:20,571 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 19:57:20,571 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 19:57:20,582 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 19:57:20,582 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 19:57:30,109 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:30] "GET /budget HTTP/1.1" 200 -
+2025-08-13 19:57:30,173 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-13 19:57:30,174 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-13 19:57:43,450 - app - INFO - Database initialized successfully
+2025-08-13 19:57:43,450 - app - INFO - Loading IBM Granite model: distilgpt2
+2025-08-13 19:57:45,235 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 19:57:46,244 - app - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 19:57:46,244 - app - INFO - Error templates created successfully
+2025-08-13 19:57:46,250 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:46] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:57:49,423 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:49] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:57:50,337 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:50] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:57:50,806 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:50] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 19:57:51,044 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 19:57:51] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 20:30:42,299 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 20:30:42] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 20:30:43,081 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 20:30:43] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 20:30:43,258 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 20:30:43] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 20:30:43,469 - werkzeug - INFO - 127.0.0.1 - - [13/Aug/2025 20:30:43] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-13 20:32:36,106 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 20:32:36,669 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 20:32:41,163 - __main__ - INFO - Database initialized successfully
+2025-08-13 20:32:41,163 - __main__ - INFO - Loading IBM Granite model: ibm-granite/granite-3.2-2b-instruct
+2025-08-13 20:32:43,845 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 20:32:49,053 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-13 20:32:49,058 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.2-2b-instruct on cuda
+2025-08-13 20:32:49,058 - __main__ - INFO - Error templates created successfully
+2025-08-13 20:32:49,063 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 20:32:49,063 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 20:32:49,070 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 20:32:49,074 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 20:52:05,750 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\api\\market.py', reloading
+2025-08-13 20:52:06,401 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 20:52:11,252 - __main__ - INFO - Database initialized successfully
+2025-08-13 20:52:11,252 - __main__ - INFO - Loading IBM Granite model: distilgpt2
+2025-08-13 20:52:13,904 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-13 20:52:15,490 - __main__ - INFO - Successfully loaded distilgpt2 on cuda
+2025-08-13 20:52:15,490 - __main__ - INFO - Error templates created successfully
+2025-08-13 20:52:15,490 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-13 20:52:15,490 - __main__ - INFO - AI Model Status: Loaded
+2025-08-13 20:52:15,500 - werkzeug - WARNING -  * Debugger is active!
+2025-08-13 20:52:15,500 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-13 21:26:34,288 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-13 21:26:34,869 - werkzeug - INFO -  * Restarting with stat
+2025-08-13 21:26:56,236 - __main__ - INFO - Database initialized successfully
+2025-08-13 21:26:56,236 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-13 21:27:09,993 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-13 21:27:10,009 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-14 07:18:33,289 - __main__ - INFO - Database initialized successfully
+2025-08-14 07:18:33,289 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 07:18:37,244 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-14 07:19:39,492 - __main__ - WARNING - Model load failed (attempt 1/3): ('Connection broken: IncompleteRead(102692870 bytes read, 4257675610 more expected)', IncompleteRead(102692870 bytes read, 4257675610 more expected)). Retrying in 10s
+2025-08-14 07:19:51,776 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-14 07:31:03,990 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 07:31:09,049 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 07:31:09,051 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 07:31:09,058 - __main__ - INFO - Error templates created successfully
+2025-08-14 07:31:09,065 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 07:31:09,065 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 07:31:09,078 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.142.73:5000
+2025-08-14 07:31:09,078 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 07:31:09,081 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 07:31:15,476 - __main__ - INFO - Database initialized successfully
+2025-08-14 07:31:15,492 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 07:31:17,678 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 07:31:22,782 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 07:31:22,790 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 07:31:22,792 - __main__ - INFO - Error templates created successfully
+2025-08-14 07:31:22,792 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 07:31:22,792 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 07:31:22,807 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 07:31:22,811 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 07:31:22,989 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:22] "GET / HTTP/1.1" 200 -
+2025-08-14 07:31:23,132 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 07:31:23,164 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 07:31:23,232 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:23] "GET /favicon.ico HTTP/1.1" 200 -
+2025-08-14 07:31:28,571 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:28] "GET /register?plan=student HTTP/1.1" 200 -
+2025-08-14 07:31:28,591 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 07:31:28,591 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 07:31:28,635 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:28] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 07:31:30,429 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:30] "GET /login HTTP/1.1" 200 -
+2025-08-14 07:31:30,453 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 07:31:30,456 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 07:31:30,507 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:30] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 07:31:47,024 - __main__ - INFO - User logged in: kirit
+2025-08-14 07:31:47,024 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:47] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-08-14 07:31:47,086 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:47] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 07:31:47,108 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 07:31:47,108 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 07:31:47,158 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:47] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 07:31:48,605 - app - INFO - Database initialized successfully
+2025-08-14 07:31:48,605 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 07:31:49,421 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:49] "GET /budget HTTP/1.1" 200 -
+2025-08-14 07:31:49,436 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 07:31:49,436 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:49] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 07:31:49,484 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:31:49] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 07:31:50,883 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 07:31:54,237 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 07:31:54,240 - app - INFO - Error templates created successfully
+2025-08-14 07:33:28,697 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:33:28] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 07:34:46,983 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 07:34:46] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 07:53:23,172 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 07:53:24,978 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 07:53:33,022 - __main__ - INFO - Database initialized successfully
+2025-08-14 07:53:33,022 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 07:53:34,977 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 07:53:39,195 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 07:53:39,201 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 07:53:39,205 - __main__ - INFO - Error templates created successfully
+2025-08-14 07:53:39,211 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 07:53:39,211 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 07:53:39,221 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 07:53:39,225 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 08:00:08,216 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 08:00:08,988 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 08:00:13,778 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:00:13,778 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:00:15,527 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:00:18,946 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:00:18,954 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:00:18,954 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:00:18,962 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:00:18,964 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:00:18,965 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 08:00:18,972 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 08:01:45,222 - app - INFO - Database initialized successfully
+2025-08-14 08:01:45,222 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:01:46,737 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 08:01:49,573 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:01:49,588 - app - INFO - Error templates created successfully
+2025-08-14 08:01:51,973 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:51] "GET /budget HTTP/1.1" 200 -
+2025-08-14 08:01:52,057 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:01:52,060 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:01:52,118 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:52] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:01:54,958 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:54] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 08:01:54,970 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:01:54,971 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:01:55,009 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:01:55] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:02:07,397 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:07] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 08:02:07,417 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:07] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 08:02:07,437 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:02:07,457 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:02:07,493 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:07] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:02:46,570 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:46] "GET /budget HTTP/1.1" 200 -
+2025-08-14 08:02:46,586 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:02:46,590 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:46] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:02:46,654 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:02:46] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:04:36,016 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:04:36] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 08:04:49,216 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:04:49] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 08:06:05,419 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:06:05] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 08:08:38,194 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:08:38] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 08:31:40,067 - __main__ - ERROR - Budget page error: Could not build url for endpoint 'finance'. Did you mean 'tax.filing_assistance' instead?
+2025-08-14 08:31:40,116 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:40] "[35m[1mGET /budget HTTP/1.1[0m" 500 -
+2025-08-14 08:31:40,159 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:40] "GET /budget?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-14 08:31:40,196 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:40] "GET /budget?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-14 08:31:40,260 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:40] "GET /budget?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-14 08:31:40,292 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:40] "[36mGET /budget?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:31:48,054 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:48] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:31:51,335 - __main__ - ERROR - Dashboard error for user 4: Could not build url for endpoint 'finance'. Did you mean 'tax.filing_assistance' instead?
+2025-08-14 08:31:51,355 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:51] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-08-14 08:31:51,382 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:51] "GET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-14 08:31:51,384 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:51] "GET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-14 08:31:51,405 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:51] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-14 08:31:51,443 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:51] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:31:54,604 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:54] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2025-08-14 08:31:54,622 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:54] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-14 08:31:54,625 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:54] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-14 08:31:54,647 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:54] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-14 08:31:54,682 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:54] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:31:58,243 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:58] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 08:31:58,272 - __main__ - ERROR - Dashboard error for user 4: Could not build url for endpoint 'finance'. Did you mean 'tax.filing_assistance' instead?
+2025-08-14 08:31:58,312 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:58] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-08-14 08:31:58,335 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:31:58,337 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 08:31:58,352 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:31:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:32:55,381 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:55] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 08:32:55,500 - __main__ - ERROR - Dashboard error for user 4: Encountered unknown tag 'comment'. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+2025-08-14 08:32:55,539 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:55] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-08-14 08:32:55,570 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:55] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:32:55,574 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:55] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 08:32:55,588 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:55] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:32:58,380 - __main__ - ERROR - Dashboard error for user 4: Encountered unknown tag 'comment'. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+2025-08-14 08:32:58,409 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:58] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-08-14 08:32:58,434 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:32:58,436 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 08:32:58,456 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:32:58,489 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:32:58] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:33:15,384 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:33:15,384 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:33:17,913 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:33:21,661 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:33:21,661 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:33:21,661 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:33:21,673 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:33:21,673 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:33:21,689 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.93.100:5000
+2025-08-14 08:33:21,689 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 08:33:21,689 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 08:33:28,568 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:33:28,568 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:33:30,946 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:33:35,692 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:33:35,692 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:33:35,692 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:33:35,698 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:33:35,698 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:33:35,707 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 08:33:35,709 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 08:33:35,777 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:33:35] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 08:33:35,806 - __main__ - ERROR - Dashboard error for user 4: Encountered unknown tag 'comment'. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+2025-08-14 08:33:35,836 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:33:35] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-08-14 08:33:35,961 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:33:35] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 08:33:35,961 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:33:35] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:33:36,013 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:33:36] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 08:34:17,683 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 08:34:18,821 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 08:34:26,001 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:34:26,001 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:34:27,877 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:34:31,716 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:34:31,716 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:34:31,716 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:34:31,727 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:34:31,727 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:34:31,733 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 08:34:31,741 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 08:34:31,823 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:34:31] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 08:34:31,939 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:34:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:34:31,944 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:34:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:34:32,020 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:34:32] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:34:33,245 - app - INFO - Database initialized successfully
+2025-08-14 08:34:33,245 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:34:34,657 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 08:34:38,296 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:34:38,296 - app - INFO - Error templates created successfully
+2025-08-14 08:36:15,889 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:36:15] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 08:36:38,231 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 08:36:39,685 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 08:36:44,567 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:36:44,568 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:36:46,111 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:36:49,282 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:36:49,288 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:36:49,289 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:36:49,293 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:36:49,293 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:36:49,293 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 08:36:49,307 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 08:43:16,728 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 08:43:17,427 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 08:56:59,147 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:56:59,147 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:57:01,161 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:57:03,925 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:57:03,925 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:57:03,936 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:57:03,936 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:57:03,941 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:57:03,948 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.115.36:5000
+2025-08-14 08:57:03,948 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 08:57:03,948 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 08:57:08,467 - __main__ - INFO - Database initialized successfully
+2025-08-14 08:57:08,467 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:57:10,224 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 08:57:13,734 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 08:57:13,734 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:57:13,734 - __main__ - INFO - Error templates created successfully
+2025-08-14 08:57:13,744 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 08:57:13,744 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 08:57:13,755 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 08:57:13,761 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 08:57:13,828 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:57:13] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 08:57:13,849 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:57:13] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 08:57:13,916 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:57:13] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:57:13,916 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:57:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:57:13,964 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:57:13] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:57:18,288 - app - INFO - Database initialized successfully
+2025-08-14 08:57:18,288 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 08:57:19,724 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 08:57:22,536 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 08:57:22,538 - app - INFO - Error templates created successfully
+2025-08-14 08:58:05,191 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:58:05] "GET /budget HTTP/1.1" 200 -
+2025-08-14 08:58:05,209 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:58:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 08:58:05,211 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:58:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 08:58:05,309 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:58:05] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 08:59:59,423 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 08:59:59] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 09:01:20,103 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:01:20] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 09:04:17,837 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:17] "GET /learning HTTP/1.1" 200 -
+2025-08-14 09:04:17,854 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:04:17,854 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:04:17,910 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:17] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:04:23,072 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:23] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 09:04:23,083 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:04:23,083 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:04:23,106 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:23] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:04:31,681 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:31] "GET /investment HTTP/1.1" 200 -
+2025-08-14 09:04:31,703 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:04:31,703 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:04:31,744 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:31] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:04:40,297 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:40] "GET /summarizer HTTP/1.1" 200 -
+2025-08-14 09:04:40,322 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:04:40,326 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:04:40,369 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:04:40] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:05:03,854 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:05:03] "GET /learning HTTP/1.1" 200 -
+2025-08-14 09:05:03,869 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:05:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:05:03,871 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:05:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:05:03,926 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:05:03] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:06:12,233 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:06:12] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 09:11:36,767 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:11:38,190 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:11:42,987 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:11:42,987 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:11:46,889 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:11:50,795 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:11:50,797 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:11:50,798 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:11:50,807 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:11:50,808 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:11:50,816 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:11:50,821 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:11:50,879 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:11:50] "GET /finance HTTP/1.1" 200 -
+2025-08-14 09:11:52,233 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:11:52] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:13:19,006 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:13:19] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:13:21,634 - app - INFO - Database initialized successfully
+2025-08-14 09:13:21,635 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:13:23,058 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 09:13:26,925 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:13:26,928 - app - INFO - Error templates created successfully
+2025-08-14 09:14:02,460 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:02] "GET /finance HTTP/1.1" 200 -
+2025-08-14 09:14:02,539 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:02] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:14:32,283 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:32] "GET /summarizer HTTP/1.1" 200 -
+2025-08-14 09:14:32,409 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:14:32,409 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:14:32,540 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:32] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:14:44,507 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:14:44] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:15:19,625 - __main__ - ERROR - Error generating AI response: Tensor on device cuda:0 is not on the expected device meta!
+2025-08-14 09:15:19,649 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:15:19] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:16:11,849 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:16:11] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 09:16:23,238 - __main__ - ERROR - Error generating AI response: Tensor on device cuda:0 is not on the expected device meta!
+2025-08-14 09:16:23,250 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:16:23] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:18:39,688 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:18:39] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:18:39,745 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:18:39] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:25:05,784 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:05] "GET /summarizer HTTP/1.1" 200 -
+2025-08-14 09:25:05,795 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:25:05,795 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:25:05,840 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:05] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:25:34,964 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:34] "GET /emergency HTTP/1.1" 200 -
+2025-08-14 09:25:34,983 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:25:34,985 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:25:35,039 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:35] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:25:36,714 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:36] "GET /learning HTTP/1.1" 200 -
+2025-08-14 09:25:36,725 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:25:36,726 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:25:36,754 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:36] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:25:40,097 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:40] "GET /summarizer HTTP/1.1" 200 -
+2025-08-14 09:25:40,103 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:25:40,103 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:25:40,139 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:40] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:25:41,780 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:41] "GET /tax HTTP/1.1" 200 -
+2025-08-14 09:25:41,791 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:25:41,791 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:25:41,823 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:41] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:25:44,143 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:44] "GET /emergency HTTP/1.1" 200 -
+2025-08-14 09:25:44,149 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:25:44,149 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:44] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:25:44,184 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:25:44] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:26:34,415 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:26:35,931 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:39:03,303 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:39:03,303 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:39:06,358 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:39:09,884 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:39:09,894 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:39:09,894 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:39:09,894 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:39:09,901 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:39:09,905 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.137.112:5000
+2025-08-14 09:39:09,905 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 09:39:09,905 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:39:15,101 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:39:15,101 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:39:18,091 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:39:22,280 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:39:22,280 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:39:22,280 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:39:22,280 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:39:22,280 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:39:22,291 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:39:22,291 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:40:10,637 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:40:10] "GET /finance HTTP/1.1" 200 -
+2025-08-14 09:40:10,702 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:40:10] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:40:10,703 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:40:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:40:10,749 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:40:10] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:42:46,881 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:42:46] "GET /investment HTTP/1.1" 200 -
+2025-08-14 09:42:46,901 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:42:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:42:46,901 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:42:46] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:42:46,962 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:42:46] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:42:51,539 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:42:51] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:45:51,141 - __main__ - ERROR - Error generating AI response: Tensor on device cuda:0 is not on the expected device meta!
+2025-08-14 09:45:52,482 - __main__ - ERROR - Error fetching comprehensive stock data: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v10/finance/quoteSummary/TSLA?modules=summaryProfile%2CfinancialData%2CquoteType%2CdefaultKeyStatistics%2CassetProfile%2CsummaryDetail&ssl=true
+2025-08-14 09:45:52,541 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:45:52] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:45:52,566 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:45:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:45:52,569 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:45:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:45:52,634 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:45:52] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:46:02,419 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:46:03,399 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:46:09,197 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 09:46:09,211 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:46:09,211 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:46:12,573 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:46:16,077 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:46:16,087 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:46:16,087 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:46:16,087 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:46:16,087 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:46:16,097 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:46:16,097 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:47:09,655 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:47:10,608 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:47:16,124 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 09:47:16,124 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:47:16,124 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:47:20,329 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:47:23,878 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:47:23,879 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:47:23,881 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:47:23,886 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:47:23,887 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:47:23,887 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:47:23,887 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:47:23,961 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:47:23] "[35m[1mPOST /finance HTTP/1.1[0m" 500 -
+2025-08-14 09:47:24,029 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:47:24] "GET /finance?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-08-14 09:47:24,030 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:47:24] "GET /finance?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-08-14 09:47:24,054 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:47:24] "GET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-08-14 09:47:24,078 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:47:24] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 09:48:12,506 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:48:12] "[35m[1mPOST /finance HTTP/1.1[0m" 500 -
+2025-08-14 09:48:12,516 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:48:12] "[36mGET /finance?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 09:48:12,516 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:48:12] "[36mGET /finance?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:48:12,533 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:48:12] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 09:48:12,553 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:48:12] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 09:48:13,885 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:48:13] "[35m[1mGET /finance HTTP/1.1[0m" 500 -
+2025-08-14 09:49:02,812 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:49:03,691 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:49:08,979 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 09:49:08,995 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:49:08,995 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:49:12,054 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:49:15,388 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:49:15,388 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:49:15,396 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:49:15,397 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:49:15,397 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:49:15,407 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:49:15,410 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:49:15,482 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:15] "GET /finance HTTP/1.1" 200 -
+2025-08-14 09:49:15,544 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:49:15,545 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:49:15,559 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:15] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:49:30,598 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:30] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:49:30,606 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:49:30,606 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:49:30,630 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:30] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:49:41,671 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:41] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:49:41,695 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:49:41,695 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:49:41,713 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:41] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:49:44,490 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:44] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:49:44,498 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:49:44,498 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:44] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:49:44,517 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:49:44] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:50:03,750 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:50:03] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:50:03,761 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:50:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:50:03,761 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:50:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:50:03,785 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:50:03] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:50:18,439 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:50:19,262 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:51:01,560 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:51:01,560 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:51:05,628 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:51:09,062 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:51:09,062 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:51:09,062 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:51:09,073 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:51:09,073 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:51:09,082 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.137.112:5000
+2025-08-14 09:51:09,084 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 09:51:09,084 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:51:14,546 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:51:14,555 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:51:17,553 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:51:22,989 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:51:22,989 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:51:22,989 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:51:22,999 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:51:22,999 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:51:23,004 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:51:23,008 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:51:23,073 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:23] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 09:51:23,104 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:23] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 09:51:23,182 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:51:23,184 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:51:23,233 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:23] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:51:25,622 - app - INFO - Database initialized successfully
+2025-08-14 09:51:25,622 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:51:25,672 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:25] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 09:51:25,698 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:51:25,699 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:25] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:51:25,722 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:25] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:51:28,391 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 09:51:31,568 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:31] "GET /api/chat/history?limit=5 HTTP/1.1" 200 -
+2025-08-14 09:51:32,675 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:51:32,676 - app - INFO - Error templates created successfully
+2025-08-14 09:51:32,692 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:32] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 09:51:32,696 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:32] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 09:51:35,742 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:35] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 09:51:40,069 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:40] "GET /budget HTTP/1.1" 200 -
+2025-08-14 09:51:40,082 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:51:40,082 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:51:40,114 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:40] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:51:55,627 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:55] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 09:51:59,062 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:59] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 09:51:59,229 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:59] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 09:51:59,413 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:51:59] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 09:52:03,685 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:52:05,232 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:52:10,914 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:52:10,914 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:52:13,595 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:52:16,650 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:52:16,650 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:52:16,650 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:52:16,660 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:52:16,660 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:52:16,666 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:52:16,670 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:52:16,738 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:16] "GET /budget HTTP/1.1" 200 -
+2025-08-14 09:52:16,806 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:52:16,808 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:52:16,831 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:16] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:52:34,802 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:34] "GET /budget HTTP/1.1" 200 -
+2025-08-14 09:52:34,816 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:52:34,816 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:52:34,841 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:52:34] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:52:44,134 - app - INFO - Database initialized successfully
+2025-08-14 09:52:44,134 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:52:46,216 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 09:52:49,353 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:52:49,353 - app - INFO - Error templates created successfully
+2025-08-14 09:55:10,830 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:55:10] "POST /api/budget/optimize HTTP/1.1" 200 -
+2025-08-14 09:55:58,844 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:56:00,162 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:56:05,973 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:56:05,974 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:56:08,754 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:56:12,576 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:56:12,578 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:56:12,579 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:56:12,584 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:56:12,584 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:56:12,589 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:56:12,591 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:56:28,383 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:56:29,253 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:56:35,060 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:56:35,060 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:56:37,581 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:56:40,839 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:56:40,839 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:56:40,843 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:56:40,847 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:56:40,848 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:56:40,853 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:56:40,853 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:56:48,256 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:56:49,093 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:56:54,644 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 09:56:54,648 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:56:54,648 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:56:57,053 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:57:00,811 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:57:00,813 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:57:00,813 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:57:00,817 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:57:00,817 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:57:00,817 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:57:00,817 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:57:16,628 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 09:57:17,430 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 09:57:23,424 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 09:57:23,429 - __main__ - INFO - Database initialized successfully
+2025-08-14 09:57:23,430 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 09:57:25,955 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 09:57:29,469 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 09:57:29,478 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 09:57:29,480 - __main__ - INFO - Error templates created successfully
+2025-08-14 09:57:29,484 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 09:57:29,484 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 09:57:29,489 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 09:57:29,489 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 09:59:28,637 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:28] "GET /finance HTTP/1.1" 200 -
+2025-08-14 09:59:28,710 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:59:28,711 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:59:28,804 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:28] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 09:59:48,827 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:48] "POST /finance HTTP/1.1" 200 -
+2025-08-14 09:59:48,842 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 09:59:48,844 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:48] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 09:59:48,865 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 09:59:48] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:01:36,511 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:01:37,404 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:01:43,238 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 10:01:43,244 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:01:43,244 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:01:45,765 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:01:49,482 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:01:49,482 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:01:49,482 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:01:49,494 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:01:49,494 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:01:49,496 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:01:49,502 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:02:35,649 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:02:36,435 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:02:41,883 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 10:02:41,883 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:02:41,883 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:02:44,300 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:02:47,839 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:02:47,849 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:02:47,849 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:02:47,855 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:02:47,856 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:02:47,857 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:02:47,861 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:04:44,659 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\venv\\Lib\\site-packages\\yfinance\\scrapers\\__init__.py', reloading
+2025-08-14 10:04:46,177 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:04:53,444 - __main__ - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 10:04:53,448 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:04:53,448 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:04:56,032 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:05:00,053 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:05:00,062 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:05:00,062 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:05:00,068 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:05:00,068 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:05:00,072 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:05:00,076 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:05:21,033 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:21] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:05:21,091 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:05:21,093 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:05:21,126 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:21] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:05:22,740 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:22] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:05:22,770 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:22] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:05:23,491 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:05:23] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:05:29,915 - app - ERROR - Error initializing Finance Agent: Groq.__init__() got an unexpected keyword argument 'id'
+2025-08-14 10:05:29,915 - app - INFO - Database initialized successfully
+2025-08-14 10:05:29,915 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:05:31,986 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 10:05:35,118 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:05:35,134 - app - INFO - Error templates created successfully
+2025-08-14 10:06:59,750 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:06:59] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 10:07:43,784 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:43] "GET /budget HTTP/1.1" 200 -
+2025-08-14 10:07:43,790 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:07:43,790 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:43] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:07:43,840 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:43] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:07:45,248 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:45] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:07:45,260 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:45] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:07:45,260 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:07:45,282 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:07:45] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:08:04,009 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:08:04] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:08:04,028 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:08:04] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:08:04,028 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:08:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:08:04,051 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:08:04] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:09:48,772 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:09:50,204 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:09:58,299 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:09:58,316 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:09:58,317 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:10:00,521 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:10:03,879 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:10:03,881 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:10:03,882 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:10:03,882 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:10:03,882 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:10:03,892 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:10:03,892 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:10:16,610 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:16] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:10:16,671 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:10:16,673 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:10:16,682 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:16] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:10:17,968 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:17] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:10:17,993 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:17] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:10:26,678 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:26] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:10:26,690 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:26] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:10:26,691 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:10:26,713 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:10:26] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:11:18,514 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:11:19,524 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:11:26,557 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:11:26,575 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:11:26,575 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:11:29,245 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:11:33,277 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:11:33,277 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:11:33,277 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:11:33,287 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:11:33,287 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:11:33,297 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:11:33,300 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:14:08,562 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:14:09,383 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:14:14,693 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:14:14,693 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:14:19,000 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:14:22,448 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:14:22,450 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:14:22,451 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:14:22,459 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:14:22,460 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:14:22,466 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:14:22,466 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:14:29,882 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:14:30,914 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:14:38,260 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:14:38,277 - __main__ - INFO - Finance LLM initialized successfully
+2025-08-14 10:14:38,277 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:14:38,277 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:14:40,796 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:14:43,939 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:14:43,939 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:14:43,949 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:14:43,949 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:14:43,949 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:14:43,964 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:14:43,964 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:15:14,455 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:15:15,238 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:15:23,016 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:15:23,019 - __main__ - INFO - Finance LLM initialized successfully
+2025-08-14 10:15:23,033 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:15:23,033 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:15:25,580 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:15:29,007 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:15:29,009 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:15:29,010 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:15:29,016 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:15:29,016 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:15:29,023 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:15:29,027 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:15:29,091 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:15:29,091 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 10:15:29,100 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:15:29,116 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 10:15:29,180 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:15:29,180 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:15:29,208 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:29] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:15:32,293 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:32] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:15:32,303 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:15:32,305 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:15:32,332 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:15:32] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:15:33,254 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:15:33,256 - app - INFO - Finance LLM initialized successfully
+2025-08-14 10:15:33,261 - app - INFO - Database initialized successfully
+2025-08-14 10:15:33,262 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:15:35,849 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 10:15:38,983 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:15:38,983 - app - INFO - Error templates created successfully
+2025-08-14 10:15:58,754 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:16:01,517 - yfinance - ERROR - $WHICH: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:16:03,258 - yfinance - ERROR - $THE: possibly delisted; no price data found  (period=1mo)
+2025-08-14 10:16:04,487 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:16:07,253 - yfinance - ERROR - $BEST: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:16:08,174 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-14 10:16:08,182 - __main__ - ERROR - Finance LLM analysis failed: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-14 10:16:08,193 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:08] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:16:08,252 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:16:08,258 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:08] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:16:08,352 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:08] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:16:23,217 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:23] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 10:16:23,244 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:16:23,246 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:16:23,310 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:23] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:16:28,871 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:28] "GET /budget HTTP/1.1" 200 -
+2025-08-14 10:16:28,897 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:16:28,900 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:16:28,966 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:16:28] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:19:00,626 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:00] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 10:19:02,604 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:02] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:19:02,648 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:19:02,648 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:19:02,746 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:02] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:19:08,192 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:08] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 10:19:19,653 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:19] "POST /api/chat/query HTTP/1.1" 200 -
+2025-08-14 10:19:20,776 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:19:22,327 - yfinance - ERROR - $WHICH: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:19:23,144 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:19:25,596 - yfinance - ERROR - $STOCK: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:19:26,117 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-14 10:19:26,117 - __main__ - ERROR - Finance LLM analysis failed: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-14 10:19:26,128 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:26] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:19:26,138 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:26] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:19:26,138 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:19:26,152 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:19:26] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:20:54,626 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:20:56,227 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:23:16,310 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:23:16,405 - __main__ - INFO - Finance LLM initialized successfully
+2025-08-14 10:23:16,421 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:23:16,421 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:23:20,817 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:23:24,352 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:23:24,354 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:23:24,354 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:23:24,358 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:23:24,358 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:23:24,369 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.137.112:5000
+2025-08-14 10:23:24,369 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 10:23:24,369 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:23:31,064 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:23:31,074 - __main__ - INFO - Finance LLM initialized successfully
+2025-08-14 10:23:31,083 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:23:31,083 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:23:35,184 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:23:38,900 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:23:38,902 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:23:38,902 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:23:38,908 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:23:38,908 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:23:38,913 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:23:38,916 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:23:38,973 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:38] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 10:23:38,977 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:38] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-14 10:23:38,997 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:38] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 10:23:39,004 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 10:23:39,060 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:23:39,067 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:23:39,072 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:23:39,079 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:23:39,145 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:23:39,154 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:39] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:23:43,383 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:43] "GET /dashboard HTTP/1.1" 200 -
+2025-08-14 10:23:43,395 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:23:43,396 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:43] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:23:43,412 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:43] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:23:44,171 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 10:23:44,173 - app - INFO - Finance LLM initialized successfully
+2025-08-14 10:23:44,178 - app - INFO - Database initialized successfully
+2025-08-14 10:23:44,178 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:23:44,409 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:44] "GET /finance HTTP/1.1" 200 -
+2025-08-14 10:23:44,420 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:23:44,421 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:44] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:23:44,491 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:23:44] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:23:47,281 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 10:23:50,940 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:23:50,940 - app - INFO - Error templates created successfully
+2025-08-14 10:24:15,609 - __main__ - WARNING - Stock data fetch failed for WHICH: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2025-08-14 10:24:17,451 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:24:24,826 - yfinance - ERROR - $STOCK: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:24:25,851 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:24:29,839 - yfinance - ERROR - $BEST: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:24:30,768 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-14 10:24:30,772 - __main__ - ERROR - Finance LLM analysis failed: Error code: 400 - {'error': {'message': "'model' : doesn't match any schema from 'anyOf'", 'type': 'invalid_request_error'}}
+2025-08-14 10:24:30,808 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:24:30] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:24:30,880 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:24:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:24:30,894 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:24:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:24:30,990 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:24:30] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:25:10,597 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:25:13,675 - yfinance - ERROR - $WHICH: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:25:15,923 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:25:17,366 - yfinance - ERROR - $STOCK: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:25:18,379 - yfinance - ERROR - HTTP Error 404: 
+2025-08-14 10:25:20,224 - yfinance - ERROR - $BEST: possibly delisted; no price data found  (period=1mo) (Yahoo error = "No data found, symbol may be delisted")
+2025-08-14 10:25:20,837 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-14 10:25:20,839 - __main__ - ERROR - Finance LLM analysis failed: Error code: 400 - {'error': {'message': "'model' : doesn't match any schema from 'anyOf'", 'type': 'invalid_request_error'}}
+2025-08-14 10:25:20,849 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:25:20] "POST /finance HTTP/1.1" 200 -
+2025-08-14 10:25:21,329 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:25:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:25:21,333 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:25:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-08-14 10:25:21,390 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:25:21] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:28:05,441 - werkzeug - INFO -  * Detected change in 'C:\\Users\\DELL\\finance_advisor\\app.py', reloading
+2025-08-14 10:28:07,776 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 10:28:13,868 - __main__ - INFO - Database initialized successfully
+2025-08-14 10:28:13,868 - __main__ - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:28:17,972 - accelerate.utils.modeling - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-08-14 10:28:21,753 - accelerate.big_modeling - WARNING - Some parameters are on the meta device because they were offloaded to the cpu.
+2025-08-14 10:28:21,753 - __main__ - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:28:21,753 - __main__ - INFO - Error templates created successfully
+2025-08-14 10:28:21,761 - __main__ - INFO - Starting Finance Advisor application on port 5000
+2025-08-14 10:28:21,761 - __main__ - INFO - AI Model Status: Loaded
+2025-08-14 10:28:21,765 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 10:28:21,771 - werkzeug - INFO -  * Debugger PIN: 125-724-813
+2025-08-14 10:28:21,845 - __main__ - ERROR - Finance route error: name 'finance_llm' is not defined
+2025-08-14 10:28:21,871 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:21] "[35m[1mPOST /finance HTTP/1.1[0m" 500 -
+2025-08-14 10:28:21,936 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:21] "[36mGET /finance?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:28:21,943 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:21] "[36mGET /finance?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 10:28:22,015 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:22] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 10:28:22,018 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:22] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 10:28:25,097 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:25] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:28:33,248 - __main__ - ERROR - Finance route error: name 'finance_llm' is not defined
+2025-08-14 10:28:33,253 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:33] "[35m[1mPOST /finance HTTP/1.1[0m" 500 -
+2025-08-14 10:28:33,261 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:33] "[36mGET /finance?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-08-14 10:28:33,261 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:33] "[36mGET /finance?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-08-14 10:28:33,276 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:33] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 10:28:33,290 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:33] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 10:28:34,918 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:34] "[35m[1mGET /finance HTTP/1.1[0m" 500 -
+2025-08-14 10:28:35,488 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:35] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:28:35,629 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:35] "[36mGET /finance?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-08-14 10:28:37,382 - werkzeug - INFO - 127.0.0.1 - - [14/Aug/2025 10:28:37] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-14 10:28:38,303 - app - INFO - Database initialized successfully
+2025-08-14 10:28:38,303 - app - INFO - Loading AI model: ibm-granite/granite-3.3-2b-instruct
+2025-08-14 10:28:40,046 - accelerate.utils.modeling - INFO - Based on the current allocation process, no modules could be assigned to the following devices due to insufficient memory:
+  - 0: 322998272 bytes required
+These minimum requirements are specific to this allocation attempt and may vary. Consider increasing the available memory for these devices to at least the specified minimum, or adjusting the model config.
+2025-08-14 10:28:43,398 - app - INFO - Successfully loaded ibm-granite/granite-3.3-2b-instruct on cuda
+2025-08-14 10:28:43,398 - app - INFO - Error templates created successfully

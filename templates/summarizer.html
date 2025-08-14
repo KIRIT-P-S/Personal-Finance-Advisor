@@ -1,0 +1,514 @@
+{% extends "base.html" %}
+
+{% block title %}Financial Summarizer - Personal Finance Advisor{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1>AI Financial Summarizer</h1>
+        <p class="text-muted">Get comprehensive AI-generated reports and insights about your financial health</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <!-- Summary Generation -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5><i class="fas fa-magic me-2"></i>Generate Financial Summary</h5>
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="summary-type" class="form-label">Summary Type</label>
+                    <select class="form-control" id="summary-type">
+                        <option value="comprehensive">Comprehensive Financial Health</option>
+                        <option value="budget">Budget Analysis</option>
+                        <option value="investment">Investment Performance</option>
+                        <option value="tax">Tax Planning Review</option>
+                        <option value="goals">Financial Goals Progress</option>
+                    </select>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="time-period" class="form-label">Time Period</label>
+                    <select class="form-control" id="time-period">
+                        <option value="current">Current Month</option>
+                        <option value="quarter">This Quarter</option>
+                        <option value="year">This Year</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+                
+                <div class="mb-3 d-none" id="custom-date-range">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <label for="start-date" class="form-label">Start Date</label>
+                            <input type="date" class="form-control" id="start-date">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="end-date" class="form-label">End Date</label>
+                            <input type="date" class="form-control" id="end-date">
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-primary" onclick="generateSummary()">
+                    <i class="fas fa-chart-bar me-1"></i>Generate AI Summary
+                </button>
+            </div>
+        </div>
+
+        <!-- Generated Summary -->
+        <div class="card mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5><i class="fas fa-file-alt me-2"></i>Financial Summary Report</h5>
+                <div>
+                    <button class="btn btn-outline-secondary btn-sm me-2" onclick="exportSummary('pdf')">
+                        <i class="fas fa-file-pdf me-1"></i>Export PDF
+                    </button>
+                    <button class="btn btn-outline-secondary btn-sm" onclick="exportSummary('email')">
+                        <i class="fas fa-envelope me-1"></i>Email Report
+                    </button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div id="summary-content">
+                    <div class="text-center py-5">
+                        <i class="fas fa-chart-line fa-3x text-muted mb-3"></i>
+                        <h5 class="text-muted">No Summary Generated</h5>
+                        <p class="text-muted">Click "Generate AI Summary" to create your personalized financial report</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Historical Summaries -->
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-history me-2"></i>Previous Reports</h5>
+            </div>
+            <div class="card-body">
+                <div id="historical-summaries">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Type</th>
+                                    <th>Period</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="summaries-table-body">
+                                <tr>
+                                    <td colspan="5" class="text-center text-muted">
+                                        <i class="fas fa-inbox me-2"></i>No previous reports found
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <!-- Quick Stats -->
+        <div class="card mb-3">
+            <div class="card-header">
+                <h5><i class="fas fa-tachometer-alt me-2"></i>Quick Financial Stats</h5>
+            </div>
+            <div class="card-body">
+                <div id="quick-stats">
+                    <div class="row text-center">
+                        <div class="col-6">
+                            <div class="stat-item mb-3">
+                                <h4 class="text-primary" id="monthly-income">₹0</h4>
+                                <small class="text-muted">Monthly Income</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-item mb-3">
+                                <h4 class="text-success" id="monthly-savings">₹0</h4>
+                                <small class="text-muted">Monthly Savings</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-item mb-3">
+                                <h4 class="text-warning" id="total-investments">₹0</h4>
+                                <small class="text-muted">Total Investments</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-item mb-3">
+                                <h4 class="text-info" id="savings-rate">0%</h4>
+                                <small class="text-muted">Savings Rate</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Financial Health Score -->
+        <div class="card mb-3">
+            <div class="card-header">
+                <h5><i class="fas fa-heartbeat me-2"></i>Financial Health Score</h5>
+            </div>
+            <div class="card-body text-center">
+                <div class="health-score-circle mb-3">
+                    <canvas id="health-score-chart" width="150" height="150"></canvas>
+                </div>
+                <h4 class="text-primary" id="health-score">0</h4>
+                <p class="text-muted mb-0" id="health-level">Calculating...</p>
+            </div>
+        </div>
+
+        <!-- AI Insights -->
+        <div class="card mb-3">
+            <div class="card-header">
+                <h5><i class="fas fa-lightbulb me-2"></i>AI Insights</h5>
+            </div>
+            <div class="card-body">
+                <div id="ai-insights">
+                    <div class="insight-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-arrow-up text-success me-2 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Positive Trend</h6>
+                                <small class="text-muted">Your savings rate has improved by 15% this month</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="insight-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-exclamation-triangle text-warning me-2 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Action Needed</h6>
+                                <small class="text-muted">Consider diversifying your investment portfolio</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="insight-item">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-target text-info me-2 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Goal Progress</h6>
+                                <small class="text-muted">You're 65% towards your emergency fund target</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary Settings -->
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-cog me-2"></i>Report Settings</h5>
+            </div>
+            <div class="card-body">
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="auto-generate" checked>
+                    <label class="form-check-label" for="auto-generate">
+                        Auto-generate monthly reports
+                    </label>
+                </div>
+                
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="email-reports">
+                    <label class="form-check-label" for="email-reports">
+                        Email reports automatically
+                    </label>
+                </div>
+                
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="include-recommendations" checked>
+                    <label class="form-check-label" for="include-recommendations">
+                        Include AI recommendations
+                    </label>
+                </div>
+                
+                <button class="btn btn-outline-primary btn-sm w-100">
+                    <i class="fas fa-save me-1"></i>Save Settings
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let healthScoreChart;
+
+document.addEventListener('DOMContentLoaded', function() {
+    loadQuickStats();
+    initializeHealthScoreChart();
+    loadAIInsights();
+    
+    // Handle time period changes
+    document.getElementById('time-period').addEventListener('change', function() {
+        const customRange = document.getElementById('custom-date-range');
+        if (this.value === 'custom') {
+            customRange.classList.remove('d-none');
+        } else {
+            customRange.classList.add('d-none');
+        }
+    });
+});
+
+function generateSummary() {
+    const summaryType = document.getElementById('summary-type').value;
+    const timePeriod = document.getElementById('time-period').value;
+    
+    const summaryContent = document.getElementById('summary-content');
+    summaryContent.innerHTML = `
+        <div class="text-center py-4">
+            <i class="fas fa-spinner fa-spin fa-2x text-primary mb-3"></i>
+            <h5>Generating AI Summary...</h5>
+            <p class="text-muted">This may take a few moments</p>
+        </div>
+    `;
+    
+    // Simulate API call to generate summary
+    setTimeout(() => {
+        const mockSummary = generateMockSummary(summaryType, timePeriod);
+        summaryContent.innerHTML = mockSummary;
+        
+        // Add to historical summaries
+        addToHistoricalSummaries(summaryType, timePeriod);
+    }, 3000);
+}
+
+function generateMockSummary(type, period) {
+    const summaries = {
+        comprehensive: `
+            <div class="summary-report">
+                <div class="report-header mb-4">
+                    <h4><i class="fas fa-chart-line text-primary me-2"></i>Comprehensive Financial Health Report</h4>
+                    <p class="text-muted">Generated on ${new Date().toLocaleDateString()}</p>
+                </div>
+                
+                <div class="row mb-4">
+                    <div class="col-md-4">
+                        <div class="summary-card bg-success text-white p-3 rounded">
+                            <h5>Overall Score</h5>
+                            <h2>78/100</h2>
+                            <small>Good Financial Health</small>
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <h6>Key Highlights</h6>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Savings rate above recommended 20%</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Diversified investment portfolio</li>
+                            <li><i class="fas fa-exclamation-triangle text-warning me-2"></i>Emergency fund needs attention</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="report-section mb-4">
+                    <h6>AI Analysis</h6>
+                    <p>Your financial health has improved significantly over the past quarter. Your consistent savings habit and smart investment choices are paying off. However, I recommend focusing on building your emergency fund to reach the ideal 6-month expense coverage.</p>
+                </div>
+                
+                <div class="report-section mb-4">
+                    <h6>Recommendations</h6>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="recommendation-item mb-3">
+                                <h6 class="text-success">Continue</h6>
+                                <ul>
+                                    <li>Regular SIP investments</li>
+                                    <li>Budget tracking discipline</li>
+                                    <li>Tax-saving investments</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="recommendation-item">
+                                <h6 class="text-warning">Improve</h6>
+                                <ul>
+                                    <li>Increase emergency fund allocation</li>
+                                    <li>Consider debt fund investments</li>
+                                    <li>Review insurance coverage</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `,
+        budget: `
+            <div class="summary-report">
+                <div class="report-header mb-4">
+                    <h4><i class="fas fa-calculator text-primary me-2"></i>Budget Analysis Report</h4>
+                    <p class="text-muted">Period: ${period === 'current' ? 'Current Month' : period}</p>
+                </div>
+                
+                <div class="budget-breakdown mb-4">
+                    <canvas id="budget-chart" width="400" height="200"></canvas>
+                </div>
+                
+                <div class="ai-analysis">
+                    <h6>AI Budget Analysis</h6>
+                    <p>Your spending patterns show good discipline in essential categories. The 50/30/20 rule is being followed well, with a slight overspend in the 'wants' category. Consider reducing dining out expenses by 15% to optimize your budget further.</p>
+                </div>
+            </div>
+        `,
+        investment: `
+            <div class="summary-report">
+                <div class="report-header mb-4">
+                    <h4><i class="fas fa-chart-pie text-primary me-2"></i>Investment Performance Report</h4>
+                    <p class="text-muted">Performance analysis for your portfolio</p>
+                </div>
+                
+                <div class="performance-metrics mb-4">
+                    <div class="row text-center">
+                        <div class="col-3">
+                            <h5 class="text-success">+12.5%</h5>
+                            <small>Total Returns</small>
+                        </div>
+                        <div class="col-3">
+                            <h5 class="text-primary">₹2,50,000</h5>
+                            <small>Portfolio Value</small>
+                        </div>
+                        <div class="col-3">
+                            <h5 class="text-warning">7</h5>
+                            <small>Holdings</small>
+                        </div>
+                        <div class="col-3">
+                            <h5 class="text-info">65%</h5>
+                            <small>Equity Allocation</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ai-analysis">
+                    <h6>AI Investment Analysis</h6>
+                    <p>Your portfolio is performing well above market averages. The equity-debt allocation aligns with your risk profile. Consider rebalancing quarterly and adding international diversification through index funds.</p>
+                </div>
+            </div>
+        `
+    };
+    
+    return summaries[type] || summaries.comprehensive;
+}
+
+function loadQuickStats() {
+    // This would typically fetch real data from API
+    document.getElementById('monthly-income').textContent = '₹75,000';
+    document.getElementById('monthly-savings').textContent = '₹22,500';
+    document.getElementById('total-investments').textContent = '₹2,50,000';
+    document.getElementById('savings-rate').textContent = '30%';
+}
+
+function initializeHealthScoreChart() {
+    const ctx = document.getElementById('health-score-chart').getContext('2d');
+    const score = 78; // This would come from actual calculation
+    
+    healthScoreChart = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+            datasets: [{
+                data: [score, 100 - score],
+                backgroundColor: ['#28a745', '#e9ecef'],
+                borderWidth: 0
+            }]
+        },
+        options: {
+            responsive: false,
+            maintainAspectRatio: false,
+            cutout: '80%',
+            plugins: {
+                legend: {
+                    display: false
+                },
+                tooltip: {
+                    enabled: false
+                }
+            }
+        }
+    });
+    
+    // Update score display
+    document.getElementById('health-score').textContent = score;
+    document.getElementById('health-level').textContent = getHealthLevel(score);
+}
+
+function getHealthLevel(score) {
+    if (score >= 80) return 'Excellent';
+    if (score >= 60) return 'Good';
+    if (score >= 40) return 'Fair';
+    return 'Needs Improvement';
+}
+
+function loadAIInsights() {
+    // AI insights would be generated from actual data analysis
+    // Current implementation shows static insights
+}
+
+function addToHistoricalSummaries(type, period) {
+    const tbody = document.getElementById('summaries-table-body');
+    const currentDate = new Date().toLocaleDateString();
+    
+    if (tbody.children[0].textContent.includes('No previous reports')) {
+        tbody.innerHTML = '';
+    }
+    
+    const row = document.createElement('tr');
+    row.innerHTML = `
+        <td>${currentDate}</td>
+        <td><span class="badge bg-primary">${type}</span></td>
+        <td>${period}</td>
+        <td><span class="badge bg-success">Generated</span></td>
+        <td>
+            <button class="btn btn-sm btn-outline-primary" onclick="viewSummary()">
+                <i class="fas fa-eye"></i>
+            </button>
+            <button class="btn btn-sm btn-outline-secondary" onclick="downloadSummary()">
+                <i class="fas fa-download"></i>
+            </button>
+        </td>
+    `;
+    
+    tbody.insertBefore(row, tbody.firstChild);
+}
+
+function exportSummary(format) {
+    if (format === 'pdf') {
+        showAlert('PDF export feature coming soon!', 'info');
+    } else if (format === 'email') {
+        showAlert('Email report feature coming soon!', 'info');
+    }
+}
+
+function viewSummary() {
+    showAlert('View summary feature coming soon!', 'info');
+}
+
+function downloadSummary() {
+    showAlert('Download feature coming soon!', 'info');
+}
+
+function showAlert(message, type) {
+    const alert = document.createElement('div');
+    alert.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+    alert.style.cssText = 'top: 20px; right: 20px; z-index: 1060; min-width: 300px;';
+    alert.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    document.body.appendChild(alert);
+    
+    setTimeout(() => {
+        alert.remove();
+    }, 4000);
+}
+</script>
+{% endblock %}

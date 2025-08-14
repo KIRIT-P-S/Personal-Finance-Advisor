@@ -1,0 +1,12 @@
+Flask==2.3.3
+Werkzeug==2.3.7
+yfinance==0.2.18
+requests==2.31.0
+torch>=2.0.0
+transformers>=4.36.0
+accelerate>=0.24.0
+phi-ai
+groq
+yfinance
+flask
+werkzeug

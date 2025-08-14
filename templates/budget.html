@@ -1,0 +1,266 @@
+{% extends "base.html" %}
+
+{% block title %}Budget Planner - Personal Finance Advisor{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1>Budget Planner</h1>
+        <p class="text-muted">Plan and track your income, expenses, and savings</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-calculator me-2"></i>Budget Calculator</h5>
+            </div>
+            <div class="card-body">
+                <form id="budget-form">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="income" class="form-label">Monthly Income (₹)</label>
+                                <input type="number" class="form-control" id="income" step="0.01" required
+                                       value="{{ budget_data.income if budget_data else '' }}">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="expenses" class="form-label">Monthly Expenses (₹)</label>
+                                <input type="number" class="form-control" id="expenses" step="0.01" required
+                                       value="{{ budget_data.expenses if budget_data else '' }}">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="savings" class="form-label">Monthly Savings (₹)</label>
+                                <input type="number" class="form-control" id="savings" step="0.01" required
+                                       value="{{ budget_data.savings if budget_data else '' }}">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="category" class="form-label">Budget Category</label>
+                                <select class="form-control" id="category">
+                                    <option value="general">General</option>
+                                    <option value="conservative">Conservative</option>
+                                    <option value="aggressive">Aggressive Savings</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-save me-1"></i>Save Budget
+                            </button>
+                        </div>
+                        <div class="col-md-6">
+                            <button type="button" id="optimize-btn" class="btn btn-success">
+                                <i class="fas fa-magic me-1"></i>Get AI Optimization
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5><i class="fas fa-chart-pie me-2"></i>Budget Visualization</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="budget-chart" width="400" height="200"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-bullseye me-2"></i>50/30/20 Rule</h5>
+            </div>
+            <div class="card-body">
+                <div id="rule-analysis">
+                    <p class="text-muted">Enter your budget details to see 50/30/20 analysis</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mt-3">
+            <div class="card-header">
+                <h5><i class="fas fa-robot me-2"></i>AI Budget Advice</h5>
+            </div>
+            <div class="card-body">
+                <div id="ai-advice">
+                    <p class="text-muted">Get personalized budget optimization advice</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let budgetChart;
+
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize chart
+    const ctx = document.getElementById('budget-chart').getContext('2d');
+    budgetChart = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+            labels: ['Expenses', 'Savings'],
+            datasets: [{
+                data: [0, 0],
+                backgroundColor: ['#dc3545', '#28a745'],
+                borderWidth: 2
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                }
+            }
+        }
+    });
+
+    // Update chart when inputs change
+    ['income', 'expenses', 'savings'].forEach(id => {
+        document.getElementById(id).addEventListener('input', updateChart);
+    });
+
+    // Budget form submission
+    document.getElementById('budget-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        saveBudget();
+    });
+
+    // Optimization button
+    document.getElementById('optimize-btn').addEventListener('click', function() {
+        optimizeBudget();
+    });
+
+    // Load existing data
+    updateChart();
+});
+
+function updateChart() {
+    const income = parseFloat(document.getElementById('income').value) || 0;
+    const expenses = parseFloat(document.getElementById('expenses').value) || 0;
+    const savings = parseFloat(document.getElementById('savings').value) || 0;
+
+    // Update chart
+    budgetChart.data.datasets[0].data = [expenses, savings];
+    budgetChart.update();
+
+    // Update 50/30/20 analysis
+    if (income > 0) {
+        const needs = income * 0.5;
+        const wants = income * 0.3;
+        const recommendedSavings = income * 0.2;
+
+        const html = `
+            <div class="mb-3">
+                <h6>Recommended Allocation:</h6>
+                <p><strong>Needs (50%):</strong> ₹${needs.toFixed(2)}</p>
+                <p><strong>Wants (30%):</strong> ₹${wants.toFixed(2)}</p>
+                <p><strong>Savings (20%):</strong> ₹${recommendedSavings.toFixed(2)}</p>
+            </div>
+            <div class="mb-3">
+                <h6>Your Current Allocation:</h6>
+                <p><strong>Expenses:</strong> ₹${expenses.toFixed(2)} (${(expenses/income*100).toFixed(1)}%)</p>
+                <p><strong>Savings:</strong> ₹${savings.toFixed(2)} (${(savings/income*100).toFixed(1)}%)</p>
+            </div>
+            <div class="alert ${savings >= recommendedSavings ? 'alert-success' : 'alert-warning'} p-2">
+                ${savings >= recommendedSavings ? 
+                  '<i class="fas fa-check"></i> Great! You\'re meeting the 20% savings goal' : 
+                  '<i class="fas fa-exclamation-triangle"></i> Consider increasing savings to 20%'}
+            </div>
+        `;
+        document.getElementById('rule-analysis').innerHTML = html;
+    }
+}
+
+function saveBudget() {
+    const data = {
+        income: parseFloat(document.getElementById('income').value),
+        expenses: parseFloat(document.getElementById('expenses').value),
+        savings: parseFloat(document.getElementById('savings').value),
+        category: document.getElementById('category').value
+    };
+
+    fetch('/api/budget/save', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data)
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.message) {
+            showAlert('Budget saved successfully!', 'success');
+        } else {
+            showAlert('Error saving budget', 'danger');
+        }
+    })
+    .catch(error => {
+        showAlert('Error saving budget', 'danger');
+    });
+}
+
+function optimizeBudget() {
+    const data = {
+        income: parseFloat(document.getElementById('income').value),
+        expenses: parseFloat(document.getElementById('expenses').value),
+        savings: parseFloat(document.getElementById('savings').value)
+    };
+
+    document.getElementById('ai-advice').innerHTML = '<p class="text-muted"><i class="fas fa-spinner fa-spin"></i> Generating advice...</p>';
+
+    fetch('/api/budget/optimize', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data)
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.advice) {
+            document.getElementById('ai-advice').innerHTML = `<div class="advice-content">${data.advice}</div>`;
+        } else {
+            document.getElementById('ai-advice').innerHTML = '<p class="text-danger">Unable to generate advice</p>';
+        }
+    })
+    .catch(error => {
+        document.getElementById('ai-advice').innerHTML = '<p class="text-danger">Error generating advice</p>';
+    });
+}
+
+function showAlert(message, type) {
+    const alert = document.createElement('div');
+    alert.className = `alert alert-${type} alert-dismissible fade show`;
+    alert.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    document.querySelector('.container').insertBefore(alert, document.querySelector('.row'));
+    
+    setTimeout(() => {
+        alert.remove();
+    }, 5000);
+}
+</script>
+{% endblock %}

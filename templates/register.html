@@ -1,0 +1,443 @@
+{% extends "base.html" %}
+
+{% block title %}Register - Personal Finance Advisor{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-success text-white text-center py-4">
+                    <h3><i class="fas fa-user-plus me-2"></i>Create Account</h3>
+                    <p class="mb-0">Join thousands of smart investors</p>
+                </div>
+                
+                <div class="card-body p-4">
+                    <form method="POST" id="register-form">
+                        <!-- Account Type Selection -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">
+                                <i class="fas fa-user-tag me-1"></i>Account Type
+                            </label>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="card h-100 account-type-card" data-type="student">
+                                        <div class="card-body text-center p-3">
+                                            <i class="fas fa-graduation-cap fa-2x text-primary mb-2"></i>
+                                            <h6>Student</h6>
+                                            <small class="text-muted">Basic features, perfect for learning</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="card h-100 account-type-card" data-type="professional">
+                                        <div class="card-body text-center p-3">
+                                            <i class="fas fa-briefcase fa-2x text-warning mb-2"></i>
+                                            <h6>Professional</h6>
+                                            <small class="text-muted">Advanced features, real-time data</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <input type="hidden" name="role" id="role" value="student" required>
+                        </div>
+                        
+                        <!-- Personal Information -->
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="full_name" class="form-label">
+                                        <i class="fas fa-id-card me-1"></i>Full Name
+                                    </label>
+                                    <input type="text" class="form-control" 
+                                           id="full_name" name="full_name" required 
+                                           placeholder="Enter your full name">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">
+                                        <i class="fas fa-phone me-1"></i>Phone Number
+                                    </label>
+                                    <input type="tel" class="form-control" 
+                                           id="phone" name="phone" 
+                                           placeholder="Enter your phone number">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Account Credentials -->
+                        <div class="mb-3">
+                            <label for="username" class="form-label">
+                                <i class="fas fa-user me-1"></i>Username
+                            </label>
+                            <input type="text" class="form-control" 
+                                   id="username" name="username" required 
+                                   placeholder="Choose a username">
+                            <div class="form-text">
+                                <i class="fas fa-info-circle text-info me-1"></i>
+                                Username must be unique and at least 3 characters long
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label">
+                                <i class="fas fa-envelope me-1"></i>Email Address
+                            </label>
+                            <input type="email" class="form-control" 
+                                   id="email" name="email" required 
+                                   placeholder="Enter your email address">
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="password" class="form-label">
+                                        <i class="fas fa-lock me-1"></i>Password
+                                    </label>
+                                    <div class="input-group">
+                                        <input type="password" class="form-control" 
+                                               id="password" name="password" required 
+                                               placeholder="Create a password">
+                                        <button class="btn btn-outline-secondary" type="button" 
+                                                id="togglePassword">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="confirm_password" class="form-label">
+                                        <i class="fas fa-lock me-1"></i>Confirm Password
+                                    </label>
+                                    <input type="password" class="form-control" 
+                                           id="confirm_password" name="confirm_password" required 
+                                           placeholder="Confirm your password">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Password Strength Indicator -->
+                        <div class="mb-3">
+                            <div class="password-strength">
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" id="password-strength-bar" 
+                                         style="width: 0%"></div>
+                                </div>
+                                <small class="text-muted" id="password-strength-text">
+                                    Password strength will appear here
+                                </small>
+                            </div>
+                        </div>
+                        
+                        <!-- Terms and Conditions -->
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" 
+                                   id="terms" name="terms" required>
+                            <label class="form-check-label" for="terms">
+                                I agree to the 
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">
+                                    Terms of Service
+                                </a> and 
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">
+                                    Privacy Policy
+                                </a>
+                            </label>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" 
+                                   id="newsletter" name="newsletter">
+                            <label class="form-check-label" for="newsletter">
+                                Send me financial tips and updates via email
+                            </label>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success btn-lg">
+                                <i class="fas fa-user-plus me-2"></i>Create Account
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <div class="text-center">
+                        <p class="mb-2">Already have an account?</p>
+                        <a href="{{ url_for('login') }}" class="btn btn-outline-primary">
+                            <i class="fas fa-sign-in-alt me-1"></i>Sign In
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Terms Modal -->
+<div class="modal fade" id="termsModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Terms of Service</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <h6>1. Acceptance of Terms</h6>
+                <p>By using our Personal Finance Advisor service, you agree to these terms...</p>
+                
+                <h6>2. Service Description</h6>
+                <p>Our service provides financial advisory tools and AI-powered recommendations...</p>
+                
+                <h6>3. User Responsibilities</h6>
+                <p>Users are responsible for the accuracy of their financial information...</p>
+                
+                <h6>4. Disclaimers</h6>
+                <p>Our advice is for informational purposes only and should not replace professional financial advice...</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Privacy Modal -->
+<div class="modal fade" id="privacyModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Privacy Policy</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Information We Collect</h6>
+                <p>We collect information you provide directly to us, such as financial data...</p>
+                
+                <h6>How We Use Your Information</h6>
+                <p>We use your information to provide personalized financial advice...</p>
+                
+                <h6>Data Security</h6>
+                <p>We implement appropriate security measures to protect your personal information...</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Account type selection
+    const accountTypeCards = document.querySelectorAll('.account-type-card');
+    const roleInput = document.getElementById('role');
+    
+    accountTypeCards.forEach(card => {
+        card.addEventListener('click', function() {
+            // Remove active class from all cards
+            accountTypeCards.forEach(c => c.classList.remove('border-primary', 'bg-light'));
+            
+            // Add active class to clicked card
+            this.classList.add('border-primary', 'bg-light');
+            
+            // Set role value
+            roleInput.value = this.dataset.type;
+        });
+    });
+    
+    // Set default selection
+    accountTypeCards[0].classList.add('border-primary', 'bg-light');
+    
+    // Password toggle
+    const togglePassword = document.getElementById('togglePassword');
+    const password = document.getElementById('password');
+    
+    togglePassword.addEventListener('click', function() {
+        const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+        password.setAttribute('type', type);
+        
+        const icon = this.querySelector('i');
+        icon.classList.toggle('fa-eye');
+        icon.classList.toggle('fa-eye-slash');
+    });
+    
+    // Password strength checker
+    password.addEventListener('input', function() {
+        checkPasswordStrength(this.value);
+    });
+    
+    // Form validation
+    const form = document.getElementById('register-form');
+    form.addEventListener('submit', function(e) {
+        if (!validateForm()) {
+            e.preventDefault();
+        }
+    });
+    
+    // Real-time validation
+    document.getElementById('username').addEventListener('blur', validateUsername);
+    document.getElementById('email').addEventListener('blur', validateEmail);
+    document.getElementById('confirm_password').addEventListener('input', validatePasswordMatch);
+});
+
+function checkPasswordStrength(password) {
+    const strengthBar = document.getElementById('password-strength-bar');
+    const strengthText = document.getElementById('password-strength-text');
+    
+    let strength = 0;
+    let feedback = [];
+    
+    // Check length
+    if (password.length >= 8) strength += 20;
+    else feedback.push('at least 8 characters');
+    
+    // Check for lowercase
+    if (/[a-z]/.test(password)) strength += 20;
+    else feedback.push('lowercase letters');
+    
+    // Check for uppercase
+    if (/[A-Z]/.test(password)) strength += 20;
+    else feedback.push('uppercase letters');
+    
+    // Check for numbers
+    if (/\d/.test(password)) strength += 20;
+    else feedback.push('numbers');
+    
+    // Check for special characters
+    if (/[!@#$%^&*(),.?":{}|<>]/.test(password)) strength += 20;
+    else feedback.push('special characters');
+    
+    // Update progress bar
+    strengthBar.style.width = strength + '%';
+    
+    // Update color and text
+    if (strength < 40) {
+        strengthBar.className = 'progress-bar bg-danger';
+        strengthText.textContent = 'Weak - Add: ' + feedback.join(', ');
+        strengthText.className = 'text-danger';
+    } else if (strength < 80) {
+        strengthBar.className = 'progress-bar bg-warning';
+        strengthText.textContent = 'Fair - Add: ' + feedback.join(', ');
+        strengthText.className = 'text-warning';
+    } else {
+        strengthBar.className = 'progress-bar bg-success';
+        strengthText.textContent = 'Strong password!';
+        strengthText.className = 'text-success';
+    }
+}
+
+function validateUsername() {
+    const username = document.getElementById('username');
+    const value = username.value.trim();
+    
+    if (value.length < 3) {
+        setFieldError(username, 'Username must be at least 3 characters long');
+        return false;
+    } else if (!/^[a-zA-Z0-9_]+$/.test(value)) {
+        setFieldError(username, 'Username can only contain letters, numbers, and underscores');
+        return false;
+    } else {
+        setFieldSuccess(username);
+        return true;
+    }
+}
+
+function validateEmail() {
+    const email = document.getElementById('email');
+    const value = email.value.trim();
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    
+    if (!emailRegex.test(value)) {
+        setFieldError(email, 'Please enter a valid email address');
+        return false;
+    } else {
+        setFieldSuccess(email);
+        return true;
+    }
+}
+
+function validatePasswordMatch() {
+    const password = document.getElementById('password');
+    const confirmPassword = document.getElementById('confirm_password');
+    
+    if (password.value !== confirmPassword.value) {
+        setFieldError(confirmPassword, 'Passwords do not match');
+        return false;
+    } else {
+        setFieldSuccess(confirmPassword);
+        return true;
+    }
+}
+
+function validateForm() {
+    let isValid = true;
+    
+    // Validate all fields
+    if (!validateUsername()) isValid = false;
+    if (!validateEmail()) isValid = false;
+    if (!validatePasswordMatch()) isValid = false;
+    
+    // Check password strength
+    const password = document.getElementById('password').value;
+    if (password.length < 6) {
+        showAlert('Password must be at least 6 characters long', 'error');
+        isValid = false;
+    }
+    
+    // Check terms acceptance
+    if (!document.getElementById('terms').checked) {
+        showAlert('Please accept the Terms of Service', 'error');
+        isValid = false;
+    }
+    
+    return isValid;
+}
+
+function setFieldError(field, message) {
+    field.classList.add('is-invalid');
+    field.classList.remove('is-valid');
+    
+    // Remove existing feedback
+    const existingFeedback = field.parentNode.querySelector('.invalid-feedback');
+    if (existingFeedback) {
+        existingFeedback.remove();
+    }
+    
+    // Add error feedback
+    const feedback = document.createElement('div');
+    feedback.className = 'invalid-feedback';
+    feedback.textContent = message;
+    field.parentNode.appendChild(feedback);
+}
+
+function setFieldSuccess(field) {
+    field.classList.add('is-valid');
+    field.classList.remove('is-invalid');
+    
+    // Remove error feedback
+    const existingFeedback = field.parentNode.querySelector('.invalid-feedback');
+    if (existingFeedback) {
+        existingFeedback.remove();
+    }
+}
+
+function showAlert(message, type) {
+    const alert = document.createElement('div');
+    alert.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+    alert.style.cssText = 'top: 20px; right: 20px; z-index: 1060; min-width: 300px;';
+    alert.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    document.body.appendChild(alert);
+    
+    setTimeout(() => {
+        alert.remove();
+    }, 5000);
+}
+</script>
+{% endblock %}

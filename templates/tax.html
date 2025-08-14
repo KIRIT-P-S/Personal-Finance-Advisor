@@ -1,0 +1,280 @@
+{% extends "base.html" %}
+
+{% block title %}Tax Calculator - Personal Finance Advisor{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1>Tax Calculator & Planning</h1>
+        <p class="text-muted">
+            {% if session.user_role == 'professional' %}
+                Comprehensive tax calculation, optimization, and filing assistance
+            {% else %}
+                Simple tax calculation and basic planning tools
+            {% endif %}
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <!-- Tax Calculator -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5><i class="fas fa-calculator me-2"></i>Income Tax Calculator (FY 2024-25)</h5>
+            </div>
+            <div class="card-body">
+                <form id="tax-calculator-form">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="annual-income" class="form-label">Annual Income (₹)</label>
+                                <input type="number" class="form-control" id="annual-income" step="0.01" required
+                                       placeholder="Enter your gross annual income">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="deductions" class="form-label">Total Deductions (₹)</label>
+                                <input type="number" class="form-control" id="deductions" step="0.01" value="0"
+                                       placeholder="80C, 80D, etc.">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="tax-regime" class="form-label">Tax Regime</label>
+                                <select class="form-control" id="tax-regime">
+                                    <option value="new">New Tax Regime</option>
+                                    <option value="old">Old Tax Regime</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-6 d-flex align-items-end">
+                            <button type="button" class="btn btn-primary w-100" onclick="calculateTax()">
+                                <i class="fas fa-chart-bar me-1"></i>Calculate Tax
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- Tax Results -->
+                <div id="tax-results" class="mt-4 d-none">
+                    <!-- Results will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        {% if session.user_role == 'professional' %}
+        <!-- Tax Filing Assistant (Professional Only) -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5><i class="fas fa-file-invoice me-2"></i>Tax Filing Assistant</h5>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-info">
+                    <i class="fas fa-info-circle me-2"></i>
+                    Professional feature: Get AI-powered guidance for tax filing
+                </div>
+                
+                <form id="filing-form">
+                    <div class="mb-3">
+                        <label class="form-label">Income Details</label>
+                        <textarea class="form-control" id="income-details" rows="3" 
+                                  placeholder="Describe your income sources (salary, business, capital gains, etc.)"></textarea>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Investment Details</label>
+                        <textarea class="form-control" id="investment-details" rows="3"
+                                  placeholder="List your investments and transactions for the year"></textarea>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Deduction Claims</label>
+                        <textarea class="form-control" id="deduction-details" rows="3"
+                                  placeholder="Describe deductions you want to claim"></textarea>
+                    </div>
+                    
+                    <button type="button" class="btn btn-success" onclick="getFilingGuidance()">
+                        <i class="fas fa-robot me-1"></i>Get AI Filing Guidance
+                    </button>
+                </form>
+                
+                <div id="filing-guidance" class="mt-4"></div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+
+    <div class="col-md-4">
+        <!-- Tax Slabs -->
+        <div class="card mb-3">
+            <div class="card-header">
+                <h5><i class="fas fa-layer-group me-2"></i>Current Tax Slabs</h5>
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <h6>New Tax Regime (FY 2024-25)</h6>
+                    <div class="tax-slab">
+                        <small><strong>₹0 - ₹3,00,000:</strong> 0%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>₹3,00,001 - ₹6,00,000:</strong> 5%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>₹6,00,001 - ₹9,00,000:</strong> 10%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>₹9,00,001 - ₹12,00,000:</strong> 15%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>₹12,00,001 - ₹15,00,000:</strong> 20%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>Above ₹15,00,000:</strong> 30%</small>
+                    </div>
+                </div>
+                
+                <div>
+                    <h6>Old Tax Regime</h6>
+                    <div class="tax-slab">
+                        <small><strong>₹0 - ₹2,50,000:</strong> 0%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>₹2,50,001 - ₹5,00,000:</strong> 5%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>₹5,00,001 - ₹10,00,000:</strong> 20%</small>
+                    </div>
+                    <div class="tax-slab">
+                        <small><strong>Above ₹10,00,000:</strong> 30%</small>
+                    </div>
+                    <p class="text-muted"><small>Plus deductions under various sections</small></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Available Deductions -->
+        <div class="card mb-3">
+            <div class="card-header">
+                <h5><i class="fas fa-receipt me-2"></i>Tax Deductions</h5>
+            </div>
+            <div class="card-body">
+                <button class="btn btn-outline-primary btn-sm w-100 mb-2" onclick="loadDeductions()">
+                    <i class="fas fa-list me-1"></i>View Available Deductions
+                </button>
+                <div id="deductions-list"></div>
+            </div>
+        </div>
+
+        <!-- Tax Planning Tips -->
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-lightbulb me-2"></i>Tax Saving Tips</h5>
+            </div>
+            <div class="card-body">
+                <div id="tax-tips">
+                    {% if session.user_role == 'professional' %}
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Maximize Section 80C investments</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Optimize salary structure</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Plan capital gains timing</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Use tax-loss harvesting</li>
+                    </ul>
+                    {% else %}
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Invest in ELSS funds</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Open PPF account</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Buy health insurance</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Keep investment proofs</li>
+                    </ul>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function loadDeductions() {
+    fetch('/api/tax/deductions')
+    .then(response => response.json())
+    .then(data => {
+        let html = '<div class="deductions-info">';
+        
+        if (data.section_80c) {
+            html += `
+                <h6>Section 80C (₹${data.section_80c.limit.toLocaleString()})</h6>
+                <ul class="list-unstyled small">
+            `;
+            const options = data.section_80c.options || data.section_80c.beginner_options || [];
+            options.forEach(option => {
+                html += `<li><i class="fas fa-arrow-right text-primary me-2"></i>${option}</li>`;
+            });
+            html += '</ul>';
+        }
+        
+        if (data.section_80d) {
+            html += `<h6>Section 80D - Health Insurance</h6>`;
+            if (typeof data.section_80d === 'object') {
+                for (const [key, value] of Object.entries(data.section_80d)) {
+                    if (key !== 'calculation') {
+                        html += `<p class="small mb-1"><strong>${key.replace('_', ' ')}:</strong> ₹${value.toLocaleString ? value.toLocaleString() : value}</p>`;
+                    }
+                }
+            } else {
+                html += `<p class="small">${data.section_80d}</p>`;
+            }
+        }
+        
+        html += '</div>';
+        document.getElementById('deductions-list').innerHTML = html;
+    })
+    .catch(error => {
+        document.getElementById('deductions-list').innerHTML = '<p class="text-muted small">Error loading deductions</p>';
+    });
+}
+
+{% if session.user_role == 'professional' %}
+function getFilingGuidance() {
+    const data = {
+        income_details: document.getElementById('income-details').value,
+        investments: document.getElementById('investment-details').value,
+        deductions: document.getElementById('deduction-details').value
+    };
+    
+    const guidanceDiv = document.getElementById('filing-guidance');
+    guidanceDiv.innerHTML = '<p class="text-muted"><i class="fas fa-spinner fa-spin"></i> Generating filing guidance...</p>';
+    
+    fetch('/api/tax/filing-assistance', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data)
+    })
+    .then(response => response.json())
+    .then(result => {
+        if (result.filing_guidance) {
+            guidanceDiv.innerHTML = `
+                <div class="alert alert-success">
+                    <h6><i class="fas fa-file-alt me-2"></i>AI Filing Guidance</h6>
+                    <div class="guidance-content">${result.filing_guidance}</div>
+                </div>
+            `;
+        } else {
+            guidanceDiv.innerHTML = '<div class="alert alert-danger">Unable to generate guidance</div>';
+        }
+    })
+    .catch(error => {
+        guidanceDiv.innerHTML = '<div class="alert alert-danger">Error generating guidance</div>';
+    });
+}
+{% endif %}
+</script>
+{% endblock %}

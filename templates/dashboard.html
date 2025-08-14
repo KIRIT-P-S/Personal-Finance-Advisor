@@ -1,0 +1,176 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Personal Finance Advisor{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1>Financial Dashboard</h1>
+        <p class="text-muted">
+            Welcome to your {{ session.get('user_role', '').title() }} dashboard
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <!-- Budget Overview -->
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-wallet me-2"></i>Budget Overview</h5>
+            </div>
+            <div class="card-body">
+                {% if budget_data %}
+                <p><strong>Monthly Income:</strong> ₹{{ "%.2f"|format(budget_data.income) }}</p>
+                <p><strong>Monthly Expenses:</strong> ₹{{ "%.2f"|format(budget_data.expenses) }}</p>
+                <p><strong>Monthly Savings:</strong> ₹{{ "%.2f"|format(budget_data.savings) }}</p>
+                <div class="progress">
+                    {% set savings_rate = (budget_data.savings / budget_data.income * 100) if budget_data.income > 0 else 0 %}
+                    <div class="progress-bar" style="width: {{ savings_rate }}%">
+                        {{ "%.1f"|format(savings_rate) }}% Savings Rate
+                    </div>
+                </div>
+                {% else %}
+                <p class="text-muted">No budget data available. <a href="{{ url_for('budget') }}">Set up your budget</a></p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Investment Portfolio -->
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-chart-pie me-2"></i>Portfolio</h5>
+            </div>
+            <div class="card-body">
+                {% if investments %}
+                <p><strong>Total Investments:</strong> {{ investments|length }}</p>
+                {% if session.get('user_role') == 'professional' %}
+                <p><strong>Portfolio Value:</strong> ₹{{ "%.2f"|format(portfolio_value) }}</p>
+                {% endif %}
+                <a href="{{ url_for('investment') }}" class="btn btn-primary btn-sm">View Portfolio</a>
+                {% else %}
+                <p class="text-muted">No investments yet. <a href="{{ url_for('investment') }}">Start investing</a></p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-bolt me-2"></i>Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-2">
+                    <a href="{{ url_for('budget') }}" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-calculator me-1"></i>Update Budget
+                    </a>
+                    <a href="{{ url_for('investment') }}" class="btn btn-outline-success btn-sm">
+                        <i class="fas fa-plus me-1"></i>Add Investment
+                    </a>
+                    <a href="{{ url_for('tax') }}" class="btn btn-outline-warning btn-sm">
+                        <i class="fas fa-file-invoice-dollar me-1"></i>Calculate Tax
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% if session.get('user_role') == 'professional' %}
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-chart-line me-2"></i>Market Overview</h5>
+            </div>
+            <div class="card-body">
+                <div id="market-indices">
+                    <p class="text-muted">Loading market data...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-lightbulb me-2"></i>AI Financial Tips</h5>
+            </div>
+            <div class="card-body">
+                <div id="ai-tips">
+                    <p class="text-muted">Loading personalized tips...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Load market data for professional users
+    {% if session.get('user_role') == 'professional' %}
+    fetch('/api/market/indices')
+        .then(response => response.json())
+        .then(data => {
+            let html = '<div class="row">';
+            for (const [region, indices] of Object.entries(data)) {
+                html += `<div class="col-md-6"><h6>${region} Markets</h6>`;
+                indices.forEach(index => {
+                    const changeClass = index.change >= 0 ? 'text-success' : 'text-danger';
+                    const changeSymbol = index.change >= 0 ? '+' : '';
+                    html += `
+                        <p class="mb-1">
+                            <strong>${index.name}:</strong> 
+                            ₹${index.price.toFixed(2)} 
+                            <span class="${changeClass}">
+                                ${changeSymbol}${index.change.toFixed(2)} (${index.change_percent.toFixed(2)}%)
+                            </span>
+                        </p>
+                    `;
+                });
+                html += '</div>';
+            }
+            html += '</div>';
+            document.getElementById('market-indices').innerHTML = html;
+        })
+        .catch(() => {
+            document.getElementById('market-indices').innerHTML = '<p class="text-danger">Failed to load market data</p>';
+        });
+    {% endif %}
+
+    // Load AI tips
+    const tipPrompts = [
+        "budget optimization tip based on my current spending",
+        "investment suggestion for my risk profile",
+        "tax saving opportunity for this financial year"
+    ];
+    const randomTip = tipPrompts[Math.floor(Math.random() * tipPrompts.length)];
+
+    fetch('/api/chat/query', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+            message: `Give me a quick ${randomTip}. Keep it under 100 words.`
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        document.getElementById('ai-tips').innerHTML = `<p>${data.response}</p>`;
+    })
+    .catch(() => {
+        document.getElementById('ai-tips').innerHTML = '<p class="text-muted">Tips unavailable at the moment</p>';
+    });
+});
+</script>
+{% endblock %}

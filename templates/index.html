@@ -1,0 +1,237 @@
+{% extends "base.html" %}
+
+{% block title %}Finance Q&A - Personal Finance Advisor{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-10 mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-4">
+                <h1 class="display-5 fw-bold text-primary">
+                    <i class="fas fa-robot me-2"></i>Finance Q&A & Stock Lookup
+                </h1>
+                <p class="lead text-muted">Get AI-powered financial advice and real-time stock data</p>
+            </div>
+
+            <!-- AI Status Alert -->
+            {% if not app_config.ai_model_loaded %}
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    AI model is currently unavailable. Limited functionality may be available.
+                </div>
+            {% else %}
+                <div class="alert alert-success">
+                    <i class="fas fa-check-circle me-2"></i>
+                    AI Financial Advisor is ready! Powered by Groq Llama
+                </div>
+            {% endif %}
+
+            <!-- Main Form -->
+            <div class="card shadow-lg border-0 mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">
+                        <i class="fas fa-question-circle me-2"></i>Ask Your Financial Question
+                    </h4>
+                </div>
+                <div class="card-body p-4">
+                    <form method="POST">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <div class="mb-3">
+                                    <label for="stock_question" class="form-label fw-bold">
+                                        <i class="fas fa-comment-dots me-1"></i>Financial Question
+                                    </label>
+                                    <textarea class="form-control form-control-lg" 
+                                             id="stock_question" 
+                                             name="stock_question" 
+                                             rows="4" 
+                                             placeholder="e.g., What's the best investment strategy for a 25-year-old software engineer? How should I diversify my portfolio?"></textarea>
+                                    <div class="form-text">Ask about investments, budgeting, tax planning, or any financial topic</div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4">
+                                <div class="mb-3">
+                                    <label for="stock_symbol" class="form-label fw-bold">
+                                        <i class="fas fa-chart-line me-1"></i>Stock Symbol (Optional)
+                                    </label>
+                                    <input type="text" 
+                                           class="form-control form-control-lg" 
+                                           id="stock_symbol" 
+                                           name="stock_symbol" 
+                                           placeholder="AAPL, GOOGL, MSFT"
+                                           style="text-transform: uppercase;">
+                                    <div class="form-text">Get real-time stock data and analysis</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <small class="text-muted">Popular symbols:</small><br>
+                                    <div class="d-flex flex-wrap gap-1">
+                                        <button type="button" class="btn btn-outline-secondary btn-sm stock-btn" data-symbol="AAPL">AAPL</button>
+                                        <button type="button" class="btn btn-outline-secondary btn-sm stock-btn" data-symbol="GOOGL">GOOGL</button>
+                                        <button type="button" class="btn btn-outline-secondary btn-sm stock-btn" data-symbol="MSFT">MSFT</button>
+                                        <button type="button" class="btn btn-outline-secondary btn-sm stock-btn" data-symbol="TSLA">TSLA</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                <i class="fas fa-search me-2"></i>Get AI Advice & Data
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Error Alert -->
+            {% if error %}
+                <div class="alert alert-danger alert-dismissible fade show">
+                    <i class="fas fa-exclamation-triangle me-2"></i>{{ error }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endif %}
+
+            <!-- AI Response -->
+            {% if ai_answer %}
+                <div class="card shadow-sm border-success mb-4">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-robot me-2"></i>AI Financial Advisor Response
+                        </h5>
+                    </div>
+                    <div class="card-body bg-light">
+                        <div class="ai-response">
+                            {{ ai_answer | nl2br }}
+                        </div>
+                        <hr>
+                        <small class="text-muted">
+                            <i class="fas fa-info-circle me-1"></i>
+                            This advice is AI-generated. Please consult with a qualified financial advisor for personalized guidance.
+                        </small>
+                    </div>
+                </div>
+            {% endif %}
+
+            <!-- Stock Data -->
+            {% if stock_data %}
+                <div class="card shadow-sm border-info mb-4">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-chart-bar me-2"></i>Stock Analysis: {{ stock_data.symbol }}
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <!-- Stock Metrics -->
+                        <div class="row mb-4">
+                            <div class="col-md-3 text-center">
+                                <h6 class="text-muted">Current Price</h6>
+                                <h3 class="text-primary">${{ "%.2f"|format(stock_data.current_price) }}</h3>
+                            </div>
+                            <div class="col-md-3 text-center">
+                                <h6 class="text-muted">Change</h6>
+                                <h3 class="{% if stock_data.change >= 0 %}text-success{% else %}text-danger{% endif %}">
+                                    {{ "%.2f"|format(stock_data.change) }}
+                                </h3>
+                            </div>
+                            <div class="col-md-3 text-center">
+                                <h6 class="text-muted">Change %</h6>
+                                <h3 class="{% if stock_data.change_percent >= 0 %}text-success{% else %}text-danger{% endif %}">
+                                    {{ "%.2f"|format(stock_data.change_percent) }}%
+                                </h3>
+                            </div>
+                            <div class="col-md-3 text-center">
+                                <h6 class="text-muted">Volume</h6>
+                                <h4 class="text-info">{{ "{:,}"|format(stock_data.volume|int) }}</h4>
+                            </div>
+                        </div>
+
+                        <!-- Day Range -->
+                        <div class="row mb-4">
+                            <div class="col-md-6 text-center">
+                                <h6 class="text-muted">Day High</h6>
+                                <h4 class="text-success">${{ "%.2f"|format(stock_data.high) }}</h4>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <h6 class="text-muted">Day Low</h6>
+                                <h4 class="text-danger">${{ "%.2f"|format(stock_data.low) }}</h4>
+                            </div>
+                        </div>
+
+                        <!-- Historical Data Table -->
+                        <h6 class="mb-3">Recent Price History (Last 10 Days)</h6>
+                        <div class="table-responsive">
+                            {{ stock_data.table|safe }}
+                        </div>
+                    </div>
+                </div>
+            {% endif %}
+
+            <!-- Quick Actions -->
+            <div class="row mt-4">
+                {% if current_user.is_authenticated %}
+                    <div class="col-md-6 text-center">
+                        <a href="{{ url_for('dashboard') }}" class="btn btn-outline-primary btn-lg">
+                            <i class="fas fa-tachometer-alt me-2"></i>Back to Dashboard
+                        </a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <a href="{{ url_for('summarizer') }}" class="btn btn-outline-success btn-lg">
+                            <i class="fas fa-file-text me-2"></i>Full Portfolio Analysis
+                        </a>
+                    </div>
+                {% else %}
+                    <div class="col-12 text-center">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <h5>Want More Features?</h5>
+                                <p class="mb-3">Register for comprehensive portfolio management, budget tracking, and personalized AI recommendations!</p>
+                                <a href="{{ url_for('register') }}" class="btn btn-primary btn-lg me-3">
+                                    <i class="fas fa-user-plus me-2"></i>Sign Up Free
+                                </a>
+                                <a href="{{ url_for('login') }}" class="btn btn-outline-primary btn-lg">
+                                    <i class="fas fa-sign-in-alt me-2"></i>Login
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Auto-uppercase stock symbol input
+    const stockInput = document.getElementById('stock_symbol');
+    if (stockInput) {
+        stockInput.addEventListener('input', function() {
+            this.value = this.value.toUpperCase();
+        });
+    }
+    
+    // Quick stock symbol buttons
+    const stockButtons = document.querySelectorAll('.stock-btn');
+    stockButtons.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const symbol = this.getAttribute('data-symbol');
+            stockInput.value = symbol;
+        });
+    });
+    
+    // Auto-resize textarea
+    const textarea = document.getElementById('stock_question');
+    if (textarea) {
+        textarea.addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = this.scrollHeight + 'px';
+        });
+    }
+});
+</script>
+{% endblock %}

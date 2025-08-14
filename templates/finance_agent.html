@@ -1,0 +1,240 @@
+{% extends "base.html" %}
+
+{% block title %}Finance Agent - AI-Powered Stock Analysis{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-10 mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-4">
+                <h1 class="display-4 fw-bold text-primary">
+                    <i class="fas fa-robot me-2"></i>📈 Finance & Stock Market Agent
+                </h1>
+                <p class="lead text-muted">Professional financial analysis powered by AI with real-time market data</p>
+            </div>
+
+            <!-- Agent Status -->
+            {% if agent_loaded %}
+                <div class="alert alert-success d-flex align-items-center">
+                    <i class="fas fa-check-circle me-2"></i>
+                    <div>
+                        <strong>Finance Agent Ready!</strong> 
+                        <small class="d-block">Equipped with YFinance tools for real-time market data and analysis</small>
+                    </div>
+                </div>
+            {% else %}
+                <div class="alert alert-danger">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    Finance Agent is offline. Please check configuration.
+                </div>
+            {% endif %}
+
+            <!-- Main Interface -->
+            <div class="card shadow-lg border-0 mb-4">
+                <div class="card-header" style="background: linear-gradient(45deg, #007bff, #0056b3);">
+                    <h4 class="mb-0 text-white">
+                        <i class="fas fa-chart-line me-2"></i>📊 Finance Insights Dashboard
+                    </h4>
+                </div>
+                <div class="card-body p-4">
+                    <form method="POST" id="financeForm">
+                        <div class="mb-4">
+                            <label for="stock_question" class="form-label fw-bold fs-5">
+                                <i class="fas fa-comments me-1 text-primary"></i>Ask a financial or stock-related question:
+                            </label>
+                            <textarea class="form-control form-control-lg" 
+                                     id="stock_question" 
+                                     name="stock_question" 
+                                     rows="4" 
+                                     placeholder="Examples:
+• What's the current price and analysis for AAPL?
+• Should I invest in Tesla stock right now?
+• Compare Microsoft and Google stocks
+• What are the best tech stocks to buy today?
+• Analyze the S&P 500 trend this week
+• Give me analyst recommendations for NVDA"
+                                     required></textarea>
+                            <div class="form-text">
+                                <i class="fas fa-lightbulb me-1"></i>
+                                The agent can fetch real-time stock prices, analyst recommendations, and fundamentals
+                            </div>
+                        </div>
+                        
+                        <!-- Quick Question Buttons -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Quick Questions:</label><br>
+                            <div class="d-flex flex-wrap gap-2">
+                                <button type="button" class="btn btn-outline-primary btn-sm quick-question" 
+                                        data-question="What are the top performing tech stocks today?">Tech Stocks</button>
+                                <button type="button" class="btn btn-outline-success btn-sm quick-question" 
+                                        data-question="Analyze AAPL stock with current price and recommendations">AAPL Analysis</button>
+                                <button type="button" class="btn btn-outline-info btn-sm quick-question" 
+                                        data-question="Compare MSFT vs GOOGL stocks with fundamentals">MSFT vs GOOGL</button>
+                                <button type="button" class="btn btn-outline-warning btn-sm quick-question" 
+                                        data-question="What's the current market sentiment and S&P 500 trend?">Market Sentiment</button>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5" id="submitBtn">
+                                <i class="fas fa-search me-2"></i>Get Finance Insights
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div id="loadingSpinner" class="text-center mb-4" style="display: none;">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="mt-2 text-muted">Fetching financial insights...</p>
+            </div>
+
+            <!-- Error Display -->
+            {% if error %}
+                <div class="alert alert-danger alert-dismissible fade show">
+                    <i class="fas fa-exclamation-triangle me-2"></i>{{ error }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endif %}
+
+            <!-- AI Response -->
+            {% if ai_answer %}
+                <div class="card shadow-sm border-success mb-4">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-chart-bar me-2"></i>📊 Finance Insights
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="finance-response" id="financeResponse">
+                            {{ ai_answer | replace('\n', '<br>') | safe }}
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">
+                                <i class="fas fa-info-circle me-1"></i>
+                                Generated by Finance Agent with real-time market data
+                            </small>
+                            <button class="btn btn-sm btn-outline-secondary" onclick="copyResponse()">
+                                <i class="fas fa-copy me-1"></i>Copy Analysis
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            {% endif %}
+
+            <!-- Features Info -->
+            <div class="card bg-light mb-4">
+                <div class="card-body">
+                    <h6 class="card-title">🚀 Finance Agent Capabilities:</h6>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-1"></i> Real-time stock prices</li>
+                                <li><i class="fas fa-check text-success me-1"></i> Analyst recommendations</li>
+                                <li><i class="fas fa-check text-success me-1"></i> Company fundamentals</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-1"></i> Technical analysis</li>
+                                <li><i class="fas fa-check text-success me-1"></i> Market trends</li>
+                                <li><i class="fas fa-check text-success me-1"></i> Risk assessment</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-1"></i> Portfolio insights</li>
+                                <li><i class="fas fa-check text-success me-1"></i> Investment advice</li>
+                                <li><i class="fas fa-check text-success me-1"></i> Market comparisons</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="row mt-4">
+                {% if current_user.is_authenticated %}
+                    <div class="col-md-6 text-center">
+                        <a href="{{ url_for('dashboard') }}" class="btn btn-outline-primary btn-lg">
+                            <i class="fas fa-tachometer-alt me-2"></i>Back to Dashboard
+                        </a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <a href="{{ url_for('investment') }}" class="btn btn-outline-success btn-lg">
+                            <i class="fas fa-chart-pie me-2"></i>Portfolio Management
+                        </a>
+                    </div>
+                {% else %}
+                    <div class="col-12 text-center">
+                        <div class="card bg-primary text-white">
+                            <div class="card-body">
+                                <h5>Unlock Full Finance Platform</h5>
+                                <p class="mb-3">Get personalized portfolio tracking, budget management, and more!</p>
+                                <a href="{{ url_for('register') }}" class="btn btn-light btn-lg me-3">
+                                    <i class="fas fa-user-plus me-2"></i>Sign Up Free
+                                </a>
+                                <a href="{{ url_for('login') }}" class="btn btn-outline-light btn-lg">
+                                    <i class="fas fa-sign-in-alt me-2"></i>Login
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('financeForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const loadingSpinner = document.getElementById('loadingSpinner');
+    const textarea = document.getElementById('stock_question');
+    
+    // Handle form submission
+    form.addEventListener('submit', function() {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Processing...';
+        loadingSpinner.style.display = 'block';
+    });
+    
+    // Quick question buttons
+    document.querySelectorAll('.quick-question').forEach(btn => {
+        btn.addEventListener('click', function() {
+            textarea.value = this.getAttribute('data-question');
+            textarea.focus();
+        });
+    });
+    
+    // Auto-resize textarea
+    textarea.addEventListener('input', function() {
+        this.style.height = 'auto';
+        this.style.height = this.scrollHeight + 'px';
+    });
+});
+
+function copyResponse() {
+    const response = document.getElementById('financeResponse').innerText;
+    navigator.clipboard.writeText(response).then(function() {
+        // Show success message
+        const btn = event.target.closest('button');
+        const originalText = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check me-1"></i>Copied!';
+        btn.classList.add('btn-success');
+        setTimeout(() => {
+            btn.innerHTML = originalText;
+            btn.classList.remove('btn-success');
+        }, 2000);
+    });
+}
+</script>
+{% endblock %}
